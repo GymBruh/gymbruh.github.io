@@ -41,7 +41,7 @@ header{background:#0A1013;padding-block:4px;flex-wrap:nowrap}
 
 #notice102{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#c8ff3e;color:#101718;z-index:20;padding:12px 20px;border-radius:12px;width:max-content;max-width:90vw}
 </style><link rel=stylesheet href="mobile103.css">
-<link rel="stylesheet" href="tour104.css"><header><a href="/" aria-label="GymBruh home" style="min-width:0"><img class=brand10 src="gymbruh_logo.svg" width=170 height=64 alt="GymBruh"></a><span>V10.4 / Atlas</span><div class=row><button id=openWeek>Weekly Plan</button><button id=account6>Sign In</button><button id=installButton aria-label="Install GymBruh" title="Install GymBruh"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button></div></header>
+<link rel="stylesheet" href="tour104.css"><link rel="stylesheet" href="coach105.css"><header><a href="/" aria-label="GymBruh home" style="min-width:0"><img class=brand10 src="gymbruh_logo.svg" width=170 height=64 alt="GymBruh"></a><span>V10.5 / Atlas</span><div class=row><button id=openWeek>Weekly Plan</button><button id=account6>Sign In</button><button id=installButton aria-label="Install GymBruh" title="Install GymBruh"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button></div></header>
 <dialog id=install101 aria-labelledby=installTitle>
 <button id=closeInstall aria-label="Close installation help">×</button>
 <img src="icon-192.png" width=56 height=56 alt="">
@@ -51,9 +51,9 @@ header{background:#0A1013;padding-block:4px;flex-wrap:nowrap}
 <p id=steps101></p><p id=cache101 role=status></p><div id=about103><p><span>Adapted geometry · <a href="https://github.com/Z-Anatomy/Unity-app_Z-Anatomy#license">Z-Anatomy & contributors</a> / BodyParts3D · stylized training model · proportions modified · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></p><p><span>Exercise associations from the training database</span></p></div>
 <small>Sign-in, cloud sync and video tracking need a connection.</small>
 </dialog>
-<dialog id=member6><button id=close6 style="float:right">Close ×</button><button id=tutorial104>Tutorial</button><div id=body6></div><p role=status id=state6></p></dialog><main>
+<dialog id=member6><button id=close6 style="float:right">Close ×</button><button id=tutorial104>Tutorial</button> <button id=openFav105>Favourites</button><div id=body6></div><p role=status id=state6></p></dialog><main>
 <div id=dock101 hidden>
-<div id=selected101><div><small id=kind101></small><h2 id=name101>Loading…</h2></div><button id=back101 hidden>Muscles</button></div>
+<div id=selected101><div><small id=kind101></small><h2 id=name101>Loading…</h2></div><button class=selected105 data-love="-1" hidden></button><button id=back101 hidden>Muscles</button></div>
 <div id=actions101>
 <button data-panel="browse" aria-controls="muscles gearPanel">Browse</button>
 <button data-panel="guide" aria-controls="guide101 eqInfo">Guide</button>
@@ -63,7 +63,7 @@ header{background:#0A1013;padding-block:4px;flex-wrap:nowrap}
 <div hidden id=view101></div>
 <aside id=gearPanel><small>Equipment Index</small><input id=eqQ placeholder="Equipment or Exercise" aria-label="Equipment or Exercise"><select id=eqType aria-label="Equipment category"><option>All Categories</option></select><div id=eqList></div></aside><aside id=muscles><label class=spread>Muscle Spacing <output id=level>0%</output><input id=gap type=range min=0 max=100 value=0></label><small>Muscle Index</small><input id=q placeholder="Muscle or Exercise" aria-label="Search muscles or exercises"><select id=split aria-label="Training split"><option>All Muscles</option><option>Push</option><option>Pull</option><option>Legs</option><option>Core</option></select><div id=list></div></aside>
 <section><div hidden id=noneGear><strong>Bodyweight</strong><p>Use your own body as resistance.</p></div><canvas id=c></canvas><div id=camera103 role=group aria-label="Camera controls"></div><div id=transport hidden></div><nav><button id=front>Front</button><button id=back>Back</button><button id=minus aria-label="Zoom out">−</button><button id=plus aria-label="Zoom in">+</button><button id=palette aria-pressed=false>Color</button><button id=reset>Reset</button></nav><div class=hint id=hint>Loading anatomy…</div></section>
-<div id=right><div id=tabs><button class=on id=bodyTab>Anatomy</button><button disabled id=gearTab>Equipment</button></div><div id=eqInfo><small id=eqKind></small><h1 id=eqName></h1><p>Illustrative model · Select an exercise to view its muscles.</p><hr><small id=eqCount></small><div id=eqMoves></div></div><article id=guide101><select id=pilots9 aria-label="3D Motion Studies" disabled><option value="">V10.4 · 228 Exercises</option></select><div id=study9 hidden><div class=row><span id=joint9></span><b class=lime id=deg9></b><button id=side9>Side View</button></div><div class=row><span id=mechanism9></span><b class=lime id=travel9></b></div><div class=row style="margin-top:10px"><button id=prev9 aria-label="Previous frame">−1</button><span style="font-variant-numeric:tabular-nums" id=frame9></span><button id=next9 aria-label="Next frame">+1</button></div><p id=studyNote>Model estimates · Technique not independently validated</p></div><details id=lab94 hidden>
+<div id=right><div id=tabs><button class=on id=bodyTab>Anatomy</button><button disabled id=gearTab>Equipment</button></div><div id=eqInfo><small id=eqKind></small><h1 id=eqName></h1><p>Illustrative model · Select an exercise to view its muscles.</p><hr><small id=eqCount></small><div id=eqMoves></div></div><article id=guide101><select id=pilots9 aria-label="3D Motion Studies" disabled><option value="">V10.5 · 228 Exercises</option></select><div id=study9 hidden><button class=selected105 data-love="-1" hidden></button><div class=row><span id=joint9></span><b class=lime id=deg9></b><button id=side9>Side View</button></div><div class=row><span id=mechanism9></span><b class=lime id=travel9></b></div><div class=row style="margin-top:10px"><button id=prev9 aria-label="Previous frame">−1</button><span style="font-variant-numeric:tabular-nums" id=frame9></span><button id=next9 aria-label="Next frame">+1</button></div><p id=studyNote>Model estimates · Technique not independently validated</p></div><details id=lab94 hidden>
 <summary>Motion Lab <span>OpenSim 4.6</span></summary>
 <select id=which94 aria-label="Joint to compare"></select>
 <section id=loads98 hidden><label><input id=use98 type=checkbox checked onchange="draw()"> <strong>3D Load Study</strong></label>
@@ -384,6 +384,12 @@ function go(page,keep=false){
  if(!plan()&&(page==='log'||page==='stats'))screen='plans'
  for(let b of by('nav5').children)b.classList.toggle('on',b.dataset.page===screen||['edit','preview'].includes(screen)&&b.dataset.page==='plans')
  root.innerHTML=({plans,preview:showPreview,edit:builder,log:workout,history,stats})[screen]()
+ if(screen==='edit'||screen==='preview'||screen==='stats'){
+ const p=screen==='edit'?draft:screen==='preview'?make(preview):plan()
+ const at=root.querySelector('h1')
+ if(at&&p)at.insertAdjacentHTML('afterend',coach105.report(p,screen==='stats'?weekRows105():null))
+ }
+ favourites105.paint()
  if(!keep)root.scrollTop=0
  if(screen==='log')bindLog()
  if(screen==='edit')bindEdit()
@@ -430,7 +436,7 @@ root.addEventListener('change',event=>{
 function builder(){
  let d=draft.days[edit]
  return title('Routine Builder','Build Your Week')+'<label>Routine Name<input id=rName maxlength=60 value="'+esc(draft.name)+'"></label><div class=days5>'+days.map((n,i)=>B(n+'<span>'+(sum(draft.days[i])||'–')+'</span>',()=>{edit=i;go('edit',true)},i===edit?'on':'')).join('')+'</div><p>Change Position to reorder exercises. Save the routine to apply this order to unstarted workouts. Leave rest days empty.</p><label>Session Name<input id=dName maxlength=40 value="'+esc(d.title)+'"></label><label>Swap with <select id=swapper><option value="">Choose Day</option>'+days.map((n,i)=>i===edit?'':'<option value="'+i+'">'+n+'</option>').join('')+'</select></label>'+
- d.rows.map((r,j)=>'<div class=row99><div class=move99><b>'+esc(ex[r.id][0])+'</b>'+position99(d.rows,j)+'</div><div class=edit99>'+B('−',()=>{if(r.n>1)r.n--;else d.rows.splice(j,1);go('edit',true)})+'<b>'+r.n+'</b>'+B('+',()=>{r.n++;go('edit',true)})+B('Remove',()=>{d.rows.splice(j,1);go('edit',true)})+'</div></div>').join('')+
+ d.rows.map((r,j)=>'<div class=row99><div class=move99>'+favourites105.heart(r.id)+'<b>'+esc(ex[r.id][0])+'</b>'+position99(d.rows,j)+'</div><div class=edit99>'+B('−',()=>{if(r.n>1)r.n--;else d.rows.splice(j,1);go('edit',true)})+'<b>'+r.n+'</b>'+B('+',()=>{r.n++;go('edit',true)})+B('Remove',()=>{d.rows.splice(j,1);go('edit',true)})+'</div></div>').join('')+
  '<h3>Add Exercises to '+days[edit]+'</h3><input id=finder placeholder="Search 228 exercises or equipment" aria-label="Find exercises"><div id=choices></div><div class="row stick5">'+B('Save & Activate',()=>{if(!draft.days.some(sum)){by('warn5').textContent='Add an exercise first.';return}let id=draft.key||newId();delete draft.key;draft.name=draft.name.trim()||'My Routine';db.plans[id]=draft;if(id===db.active){save();start(selected)}else activate(id)},'on')+B('Cancel',()=>go('plans'))+'<span id=warn5></span></div>'
 }
 function bindEdit(){
@@ -452,22 +458,35 @@ const timed=id=>[51,63,64,118,120,133,135,136,137,138,146,147,148,184,206,217,21
 const format=(s,id)=>(+s.kg?+s.kg+' kg':'0 kg')+' × '+s.reps+(timed(id)?' s':'')
 const series=id=>all().flatMap(([key,l])=>l.rows.filter(r=>r.id===id&&r.sets.some(valid)).map(r=>({key,l,r})))
 let session
+function weekRows105(){
+ const m=shift(selected,-day(selected))
+ return days.flatMap((_,i)=>(db.logs[logKey(shift(m,i))]?.rows||[]).map(r=>({id:r.id,n:r.sets.filter(valid).length})))
+}
+function update105(){
+ if(!by('daily105'))return
+ const history=all().map(x=>x[1]).filter(l=>l.date<selected)
+ by('daily105').innerHTML=coach105.daily(session,history,valid,timed)
+ const w=by('week105'),open=w.querySelector('details')?.open
+ w.innerHTML=coach105.report(plan(),weekRows105())
+ w.firstElementChild.open=!!open
+}
 function workout(){
  let p=plan(),monday=shift(selected,-day(selected)),d=p.days[day(selected)],key=logKey()
  session=db.logs[key]||{date:selected,plan:db.active,name:p.name,title:d.title,rows:d.rows.map(pack)}
  let l=session
  let out=title('Active Routine',p.name)+'<div class=row>'+B('‹ Week',()=>start(shift(selected,-7)))+B('Today',()=>start(today()))+B('Week ›',()=>start(shift(selected,7)))+'<input aria-label="Workout date" type=date id=date5 value="'+selected+'"></div><div class=days5>'+days.map((n,i)=>{let x=shift(monday,i),a=db.logs[logKey(x)],mark=a&&complete(a)?(complete(a)===planned(a)?'✓':complete(a)+'/'+planned(a)):sum(p.days[i])?'•':'–';return B(n+'<span>'+date(x).getDate()+' '+mark+'</span>',()=>start(x),selected===x?'on':'')}).join('')+'</div><p>• Training &nbsp; – Rest &nbsp; ✓ Complete</p><div class=line5><h3>'+esc(l.rows.length?l.title:'Rest Day')+'</h3>'+B('Edit Routine',()=>{editPlan(p,db.active);edit=day(selected);go('edit')})+'</div>'
+ out+='<div id=week105>'+coach105.report(p,weekRows105())+'</div>'
  if(!l.rows.length)return out+'<p>No exercises scheduled for '+pretty(selected)+'. Pick a training day above or add one in Edit Routine.</p>'
- out+='<div class=panel5><b id=done5></b><progress id=bar5></progress><p>Change Position for this date only. Use Edit Routine to change future workouts.</p><p>Enter kg and reps, then tap ✓. Use 0 kg for bodyweight.</p><details><summary>First Workout? Quick Tips</summary><p>For a pair of dumbbells, enter the weight of one dumbbell consistently. Skip warm-up sets. Start light and finish with about two good reps left. Last shows your previous completed set at the same position. For holds, log seconds.</p></details></div>'
+ out+='<details class=review105><summary>Daily Insights</summary><div id=daily105 aria-live=polite></div></details><div class=panel5><b id=done5></b><progress id=bar5></progress><p>Change Position for this date only. Use Edit Routine to change future workouts.</p><p>Enter kg and reps, then tap ✓. Use 0 kg for bodyweight.</p><details><summary>First Workout? Quick Tips</summary><p>For a pair of dumbbells, enter the weight of one dumbbell consistently. Skip warm-up sets. Start light and finish with about two good reps left. Last shows your previous completed set at the same position. For holds, log seconds.</p></details></div>'
  if(db.logs[key]&&d.rows.some(r=>!l.rows.some(x=>x.id===r.id)))out+='<p>This date has a saved session. Routine edits apply to unstarted sessions.</p>'+B('Add Missing Exercises from Routine',()=>{for(let r of d.rows)if(!l.rows.some(x=>x.id===r.id))l.rows.push(pack(r));save();go('log',true)})
  return out+l.rows.map(({id,sets},j)=>{
  let old=series(id).find(x=>x.l.date<selected),r=presets[id],rep=r?.reps||targets[cat[r?.p[0]]]?.[1]
- return '<div class=panel5><div class=move99><small>Exercise '+(j+1)+' / '+l.rows.length+'</small>'+position99(l.rows,j)+'</div><h3>'+esc(ex[id][0])+'</h3><p>'+esc(ex[id][4])+(r?' · Aim for '+rep+(timed(id)?'':' reps'):'')+'</p>'+(r?'<details><summary>How to Do It</summary><p>'+esc(r.cue)+' Avoid '+esc(r.avoid)+'</p></details>':'')+'<div class=entry5><small>Set</small><small>Last</small><small>kg</small><small>'+(timed(id)?'Sec':'Reps')+'</small><small>Done</small></div>'+
+ return '<div class=panel5><div class=move99><small>Exercise '+(j+1)+' / '+l.rows.length+'</small>'+position99(l.rows,j)+'</div>'+favourites105.heart(id)+'<h3>'+esc(ex[id][0])+'</h3><p>'+esc(ex[id][4])+(r?' · Aim for '+rep+(timed(id)?'':' reps'):'')+'</p>'+(r?'<details><summary>How to Do It</summary><p>'+esc(r.cue)+' Avoid '+esc(r.avoid)+'</p></details>':'')+'<div class=entry5><small>Set</small><small>Last</small><small>kg</small><small>'+(timed(id)?'Sec':'Reps')+'</small><small>Done</small></div>'+
  sets.map((s,i)=>{let prev=old?.r.sets[i];return '<div class="entry5 '+(s.done?'checked5':'')+'"><b>'+(i+1)+'</b><span>'+(prev&&valid(prev)?format(prev,id):'—')+'</span>'+['kg','reps'].map(k=>'<input type=number min="'+(k==='kg'?0:1)+'" step="'+(k==='kg'?'any':1)+'" data-j="'+j+'" data-i="'+i+'" data-field="'+k+'" aria-label="'+esc(ex[id][0])+' set '+(i+1)+' '+(k==='reps'&&timed(id)?'seconds':k)+'" inputmode="'+(k==='kg'?'decimal':'numeric')+'" placeholder="'+(k==='kg'?'0':'–')+'" value="'+esc(s[k])+'">').join('')+'<button class="tick5 '+(s.done?'on':'')+'" data-j="'+j+'" data-i="'+i+'" aria-label="Complete set '+(i+1)+'" aria-pressed="'+s.done+'">✓</button></div>'}).join('')+'<div class=row>'+B('＋ Set',()=>{sets.push(blank());commit();go('log',true)})+(sets.length>1?B('− Last Set',()=>{let s=sets.at(-1);if((s.done||s.kg||s.reps)&&!confirm('Remove the last set and its entries?'))return;sets.pop();commit();go('log',true)}):'')+B('Progress',()=>{progressId=id;go('history')})+'</div></div>'
  }).join('')+'<label>Session Notes<textarea id=notes5 placeholder="How did it feel?">'+esc(l.notes||'')+'</textarea></label>'+B('View History',()=>{progressId=null;go('history')},'wide5')
 }
 function commit(){db.logs[logKey()]=session;save();meter()}
-function meter(){if(!by('done5'))return;let a=complete(session),b=planned(session);by('done5').textContent=(a===b?'Workout complete · ':'')+a+' / '+b+' sets · '+pretty(selected);by('bar5').max=b;by('bar5').value=a;root.querySelectorAll('.days5 button span')[day(selected)].textContent=date(selected).getDate()+' '+(a===b?'✓':a?a+'/'+b:'•')}
+function meter(){if(!by('done5'))return;update105();let a=complete(session),b=planned(session);by('done5').textContent=(a===b?'Workout complete · ':'')+a+' / '+b+' sets · '+pretty(selected);by('bar5').max=b;by('bar5').value=a;root.querySelectorAll('.days5 button span')[day(selected)].textContent=date(selected).getDate()+' '+(a===b?'✓':a?a+'/'+b:'•')}
 function bindLog(){
  by('date5').onchange=e=>{if(e.target.value)start(e.target.value)}
  if(!by('done5'))return
@@ -529,7 +548,7 @@ by('openWeek').onclick=()=>{if(!cloud.enter())return;by('weekly').showModal();go
 window.addEventListener('weekly102',e=>{if(!cloud.enter())return;if(!by('weekly').open)by('weekly').showModal();go(e.detail)})
 by('closeWeek').onclick=()=>by('weekly').close()
 by('export5').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(db,null,2)],{type:'application/json'}));a.download='GymBruh-'+today()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
-return {reset(doc){db=doc||{plans:{},logs:{},active:''};metric7="";session=draft=progressId=null;screen=plan()?'log':'plans';selected=today();actions=[];root.replaceChildren()},add(id,n,d){if(!plan()){db.active=newId();db.plans[db.active]=empty('My Routine')}let dayPlan=plan().days[days.indexOf(d)];insert(dayPlan,id,n);save();screen='log';return dayPlan.rows.find(r=>r.id===id).n}}
+return {custom105(p){if(!by('weekly').open)by('weekly').showModal();editPlan(p)},reset(doc){queueMicrotask(()=>favourites105.reset(doc));db=doc||{plans:{},logs:{},active:''};metric7="";session=draft=progressId=null;screen=plan()?'log':'plans';selected=today();actions=[];root.replaceChildren()},add(id,n,d){if(!plan()){db.active=newId();db.plans[db.active]=empty('My Routine')}let dayPlan=plan().days[days.indexOf(d)];insert(dayPlan,id,n);save();screen='log';return dayPlan.rows.find(r=>r.id===id).n}}
 })()
 
 
@@ -589,8 +608,9 @@ function details(){
  $('add').onclick=()=>{if(!cloud.enter())return;let n=+$('nsets').value;if(!Number.isInteger(n)||n<1||n>20){$('note').textContent='Enter 1–20 whole sets.';return}let total=tracker.add(id,n,lastDay);$('note').textContent='Added '+n+' sets on '+lastDay+' · '+total+' planned that day'}
 
  }else{box.textContent='Reference only · Blue shows linked muscles. No coaching or set totals for this movement. '+exercise[1]}
- movementUI(id);if(exercise)cameraHome103=[angle,tilt,z,center.slice()];links102.sync()
+ favourites105.select(id);movementUI(id);if(exercise)cameraHome103=[angle,tilt,z,center.slice()];links102.sync()
  xs.forEach(x=>btn(moves,(limited.has(ex.indexOf(x))?'':still.has(ex.indexOf(x))?'◇ ':'▶ ')+x[0],()=>openMove(ex.indexOf(x)),exercise===x,presets[ex.indexOf(x)]?(presets[ex.indexOf(x)].p.includes(sel)?'Primary':'Secondary')+' · '+x[4]:'Reference only'))
+ favourites105.decorate(moves,xs)
 }
 let lastDay='Mon'
 $('returnM').onclick=()=>selectM(sel,true)
@@ -813,6 +833,7 @@ function gearDetails(){
  $('eqMoves').append(note)
 
  for(let x of xs)btn($('eqMoves'),(limited.has(ex.indexOf(x))?'':still.has(ex.indexOf(x))?'◇ ':'▶ ')+x[0],()=>{setMode(false);let id=ex.indexOf(x),k=presets[id]?.p[0]??groups.findIndex((_,i)=>has(x,i));if(k>=0)sel=k;listing();openMove(id)},false,x[4])
+ favourites105.decorate($('eqMoves'),xs)
  $('noneGear').hidden=item!=='Bodyweight'
  
 }
@@ -972,5 +993,5 @@ iso.onclick=()=>{isolated=!isolated;hint.textContent=isolated?groups[sel][1]:'Dr
 focusM.onclick=()=>{gap.value=0;level.textContent='0%';focus();draw()};q.oninput=listing;split.onchange=()=>{listing();draw()};window.onresize=resize
 c.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;hint.textContent='Restoring 3D view…'});c.addEventListener('webglcontextrestored',()=>{objects.length=0;parts=[];P=g.createProgram();init().then(()=>{if(gear)loadGear(item)})});window.addEventListener('DOMContentLoaded',()=>init().catch(e=>{hint.textContent=e.message;console.error(e)}))
 window.addEventListener('DOMContentLoaded',cloud.boot)
-</script><script src="mobile103.js"></script><script src="links103.js"></script><script src="tour104.js"></script></html>
+</script><script src="coach105.js"></script><script src="mobile103.js"></script><script src="links103.js"></script><script src="tour104.js"></script></html>
 

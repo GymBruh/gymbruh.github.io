@@ -1,0 +1,28 @@
+#openFav105{color:var(--lime);margin-bottom:12px}
+#favs105{width:min(94vw,510px);max-height:88dvh;overflow:auto;box-sizing:border-box}
+#favs105 h2{margin:6px 0 18px}
+#favs105 p,.review105 p{font-size:14px;line-height:1.5;color:#bbc6ca}
+#make105,.review105{padding:14px;margin:12px 0;background:#111c20;border:1px solid #314145;border-radius:14px;text-align:left}
+.review105 summary,.review105 a{color:var(--lime);cursor:pointer;font-size:15px}
+.review105 b,.review105 h3{color:#f5f8f8}
+#make105 h3{margin-top:0}
+.cols105{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cols105 input,#search105{width:100%;min-width:0;margin-top:6px;box-sizing:border-box}
+#make105 button,#use105{width:100%;min-height:44px}
+#use105{margin-bottom:16px}
+.fav105,.day105{display:flex;align-items:center;gap:10px;padding:7px 0;border-bottom:1px solid #293638}
+.day105{align-items:flex-start;font-size:14px;line-height:1.6}
+.day105 b{min-width:44px;color:var(--lime)}
+.fav105 [data-open]{flex:1;text-align:left;background:transparent;border:0}
+body button[data-love]{font:28px/1 Arial;padding:0;width:44px;height:44px;min-width:44px;flex:none;color:#edf3f4;background:#172126;border:1px solid #384448;border-radius:50%}
+body button[data-love][aria-pressed=true]{color:#ff435d;background:#30171e;border-color:#953041}
+[data-love][hidden],.equipment #selected101 .selected105{display:none!important}
+.panel5>[data-love],#study9>.selected105{float:right;margin-left:6px}
+.grid105{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;font-size:13px;gap:9px;text-align:right}
+.grid105>*:nth-child(4n+1){text-align:left;overflow-wrap:anywhere}
+.grid105 strong{color:var(--lime)}
+@media(max-width:850px){#study9>.selected105{display:none}#selected101>div{min-width:0}#selected101{gap:5px}#member6>button{padding:8px;font-size:13px}#favs105{padding:16px}}
+.pick105{display:flex;align-items:center;gap:8px}
+.pick105 button:first-child{min-width:0;flex:1}
+#moves .pick105 [data-love],#eqMoves .pick105 [data-love]{width:44px;text-align:center;padding:0}
+#favs105 #preview105{scroll-margin:14px}

@@ -1,5 +1,5 @@
-const cacheName='gymbruh-public-10.4.0'
-const files=['/','/tour104.js','/tour104.css','/mobile103.css','/mobile103.js','/links103.js','/install101.js','/manifest.webmanifest',
+const cacheName='gymbruh-public-10.5.0'
+const files=['/','/coach105.js','/coach105.css','/tour104.js','/tour104.css','/mobile103.css','/mobile103.js','/links103.js','/install101.js','/manifest.webmanifest',
  '/gymbruh_logo.svg','/gymbruh_icon.svg','/icon-180.png','/icon-192.png','/icon-512.png',
  '/atlas6.js','/baked92.js','/motion93.js','/rig94.js','/studies94.js','/geometry94.js',
  '/capture94.js','/lab10.js','/body98.js','/loads10.js','/torque96.js','/opensim10.py']
