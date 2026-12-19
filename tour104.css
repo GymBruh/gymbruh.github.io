@@ -1,0 +1,18 @@
+#tutorial104{color:#bdff37;margin-bottom:12px}
+#tour104{width:min(92vw,395px);max-height:88dvh;padding:20px;box-sizing:border-box;background:#101719;border:1px solid #384647;color:#f5f8f7;overflow:auto}
+#tour104::backdrop{background:#020809b8}
+#tour104[data-edge]::backdrop{background:transparent}
+#tour104[data-edge=top]{margin:14px auto auto}
+#tour104[data-edge=bottom]{margin:auto auto 14px}
+#tour104 i{position:fixed;pointer-events:none;border-radius:12px;outline:2px solid #bcff30;box-shadow:0 0 0 200vmax #030809a6;z-index:-1}
+#tour104 small{color:#beff39;letter-spacing:.08em;text-transform:uppercase}
+#tour104 h2{font-size:24px;margin:7px 0 14px;outline:none}
+#tour104 p{line-height:1.5;font-size:15px;color:#d2dcdf}
+#tour104 button{min-height:44px;font-size:14px;padding:8px 11px}
+#tour104 .topic{display:flex;width:100%;align-items:center;gap:12px;margin:5px 0;text-align:left;color:#ebeff0;background:#192124}
+#tour104 .topic span{width:20px;text-align:center}
+#tour104 .topic[data-done]{color:#93f87d;background:#132c20;border-color:#30744b}
+#tour104 footer{display:flex;justify-content:flex-end;gap:6px;margin-top:16px;flex-wrap:wrap}
+#tour104 .go{background:#bdff37;color:#0c120b;font-weight:bold;flex:1}
+body:has(#tour104[open]){overflow:hidden}
+#tour104[data-edge]::before{content:"";position:absolute;inset:0;background:#101719;z-index:-1;border-radius:inherit} #tour104 i{z-index:-2} #tour104 footer{border:0;padding:0} #tour104[data-edge]{padding:16px} #tour104[data-edge] p{margin:8px 0}
