@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GymBruh</title>
+<style>body{background:#0a1013;color:white;font:18px system-ui;margin:10%}a{color:#c8ff3e}</style>
+<a href="/">Open GymBruh</a>
+<script>
+const route=location.pathname.match(/^\/(exercise|muscle|equipment|panel|plan)=([a-z0-9-]+)\/?$/i)
+if(route){
+ const q=new URLSearchParams(location.search)
+ q.set(route[1].toLowerCase(),route[2])
+ location.replace('/?'+q)
+}
+</script></html>

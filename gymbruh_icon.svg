@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 58 236 224" width="64" height="64" role="img" aria-labelledby="t d" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="t">GymBruh logo</title>
+  <desc id="d">GymBruh weight plate emblem</desc>
+  <defs>
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="300" height="300">
+      <rect width="300" height="300" fill="#fff"/>
+      <path d="M52 112 L132 30" stroke="#000" stroke-width="9" fill="none"/>
+    </mask>
+  </defs>
+
+  <!-- background: delete this rect for a transparent logo -->
+  <rect id="bg" width="900" height="340" rx="24" fill="#0A1013"/>
+
+  <!-- emblem: plate-as-G, bar as crossbar -->
+  <g transform="translate(20 20) skewX(-8)">
+    <g mask="url(#cut)">
+      <path d="M206.7 105.7 A72 72 0 1 0 222 150" fill="none" stroke="#F4F6F3" stroke-width="32" stroke-linecap="butt"/>
+    </g>
+    <rect x="146" y="138" width="92" height="24" fill="#C8FF3E"/>
+    <rect x="132" y="124" width="14" height="52" fill="#F4F6F3"/>
+    <circle cx="150" cy="150" r="5" fill="#0A1013"/>
+  </g>
+
+</svg>

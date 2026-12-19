@@ -1,0 +1,1 @@
+window.MB_CONFIG={url:'https://lswqsgpkpewuhxunbbgr.supabase.co',key:'sb_publishable_hmZuBT0kRYhiSH6YwqJNyA_wYI-bLZ2',google:'679248723733-12uhof6n02asdtilm5m74ftifp7ktq0s.apps.googleusercontent.com'}
