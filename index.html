@@ -39,21 +39,16 @@ header{background:#0A1013;padding-block:4px;flex-wrap:nowrap}
  .brand10{width:min(41vw,164px);min-width:0}
 }
 
-footer{padding:5px 16px;justify-content:center}
-footer button{background:transparent;border:none;color:#bfced2;padding:7px 12px;font-size:13px}
-#creditPanel102{max-width:min(92vw,420px);background:#111c20;color:#edf4f5;border:1px solid #334348;border-radius:16px;padding:20px;line-height:1.6}
-#creditPanel102::backdrop{background:#03080abe}
 #notice102{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#c8ff3e;color:#101718;z-index:20;padding:12px 20px;border-radius:12px;width:max-content;max-width:90vw}
-@media(max-width:850px){#share102{margin-left:auto}}
-</style><link rel=stylesheet href="mobile101.css">
-<header><img class=brand10 src="gymbruh_logo.svg" width=170 height=64 alt="GymBruh"><span>V10.2 / Atlas</span><div class=row><button id=openWeek>Weekly Plan</button><button id=account6>Sign In</button><button id=installButton aria-label="Install GymBruh" title="Install GymBruh"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button></div></header>
+</style><link rel=stylesheet href="mobile103.css">
+<header><img class=brand10 src="gymbruh_logo.svg" width=170 height=64 alt="GymBruh"><span>V10.3 / Atlas</span><div class=row><button id=openWeek>Weekly Plan</button><button id=account6>Sign In</button><button id=installButton aria-label="Install GymBruh" title="Install GymBruh"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button></div></header>
 <dialog id=install101 aria-labelledby=installTitle>
 <button id=closeInstall aria-label="Close installation help">×</button>
 <img src="icon-192.png" width=56 height=56 alt="">
 <h2 id=installTitle>Install GymBruh</h2>
 <p>Open the atlas from your home screen. After the first online visit, you can explore the 3D exercises offline.</p>
 <button id=native101 class=on hidden>Install App</button>
-<p id=steps101></p><p id=cache101 role=status></p>
+<p id=steps101></p><p id=cache101 role=status></p><div id=about103><p><span>Adapted geometry · <a href="https://github.com/Z-Anatomy/Unity-app_Z-Anatomy#license">Z-Anatomy & contributors</a> / BodyParts3D · stylized training model · proportions modified · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></p><p><span>Exercise associations from the training database</span></p></div>
 <small>Sign-in, cloud sync and video tracking need a connection.</small>
 </dialog>
 <dialog id=member6><button id=close6 style="float:right">Close ×</button><div id=body6></div><p role=status id=state6></p></dialog><main>
@@ -67,8 +62,8 @@ footer button{background:transparent;border:none;color:#bfced2;padding:7px 12px;
 </div></div>
 <div hidden id=view101></div>
 <aside id=gearPanel><small>Equipment Index</small><input id=eqQ placeholder="Equipment or Exercise" aria-label="Equipment or Exercise"><select id=eqType aria-label="Equipment category"><option>All Categories</option></select><div id=eqList></div></aside><aside id=muscles><label class=spread>Muscle Spacing <output id=level>0%</output><input id=gap type=range min=0 max=100 value=0></label><small>Muscle Index</small><input id=q placeholder="Muscle or Exercise" aria-label="Search muscles or exercises"><select id=split aria-label="Training split"><option>All Muscles</option><option>Push</option><option>Pull</option><option>Legs</option><option>Core</option></select><div id=list></div></aside>
-<section><div hidden id=noneGear><strong>Bodyweight</strong><p>Use your own body as resistance.</p></div><canvas id=c></canvas><div id=transport hidden></div><nav><button id=front>Front</button><button id=back>Back</button><button id=minus>−</button><button id=plus>+</button><button id=palette aria-pressed=false>Color</button><button id=reset>Reset</button></nav><div class=hint id=hint>Loading anatomy…</div></section>
-<div id=right><div id=tabs><button class=on id=bodyTab>Anatomy</button><button disabled id=gearTab>Equipment</button></div><div id=eqInfo><small id=eqKind></small><h1 id=eqName></h1><p>Illustrative model · Select an exercise to view its muscles.</p><hr><small id=eqCount></small><div id=eqMoves></div></div><article id=guide101><select id=pilots9 aria-label="3D Motion Studies" disabled><option value="">V10.2 · 228 Exercises</option></select><div id=study9 hidden><div class=row><span id=joint9></span><b class=lime id=deg9></b><button id=side9>Side View</button></div><div class=row><span id=mechanism9></span><b class=lime id=travel9></b></div><div class=row style="margin-top:10px"><button id=prev9 aria-label="Previous frame">−1</button><span style="font-variant-numeric:tabular-nums" id=frame9></span><button id=next9 aria-label="Next frame">+1</button></div><p id=studyNote>Model estimates · Technique not independently validated</p></div><details id=lab94 hidden>
+<section><div hidden id=noneGear><strong>Bodyweight</strong><p>Use your own body as resistance.</p></div><canvas id=c></canvas><div id=camera103 role=group aria-label="Camera controls"></div><div id=transport hidden></div><nav><button id=front>Front</button><button id=back>Back</button><button id=minus aria-label="Zoom out">−</button><button id=plus aria-label="Zoom in">+</button><button id=palette aria-pressed=false>Color</button><button id=reset>Reset</button></nav><div class=hint id=hint>Loading anatomy…</div></section>
+<div id=right><div id=tabs><button class=on id=bodyTab>Anatomy</button><button disabled id=gearTab>Equipment</button></div><div id=eqInfo><small id=eqKind></small><h1 id=eqName></h1><p>Illustrative model · Select an exercise to view its muscles.</p><hr><small id=eqCount></small><div id=eqMoves></div></div><article id=guide101><select id=pilots9 aria-label="3D Motion Studies" disabled><option value="">V10.3 · 228 Exercises</option></select><div id=study9 hidden><div class=row><span id=joint9></span><b class=lime id=deg9></b><button id=side9>Side View</button></div><div class=row><span id=mechanism9></span><b class=lime id=travel9></b></div><div class=row style="margin-top:10px"><button id=prev9 aria-label="Previous frame">−1</button><span style="font-variant-numeric:tabular-nums" id=frame9></span><button id=next9 aria-label="Next frame">+1</button></div><p id=studyNote>Model estimates · Technique not independently validated</p></div><details id=lab94 hidden>
 <summary>Motion Lab <span>OpenSim 4.6</span></summary>
 <select id=which94 aria-label="Joint to compare"></select>
 <section id=loads98 hidden><label><input id=use98 type=checkbox checked onchange="draw()"> <strong>3D Load Study</strong></label>
@@ -113,8 +108,7 @@ Equivalent Force at Selected Joint <b id=force97 style="color:#C8FF3E"></b>
 <div class=row><button id=osim94>Model .osim</button><a href="opensim10.py" download>Python replay</a></div>
 <p>Elbows and knees only. Marker positions are camera-relative estimates. Export input before changing exercises.</p>
 </details><button id=returnM hidden>← Muscle Guide</button><br><small id=tag></small><h1 id=titleM></h1><p id=latin></p><div id=toolsM><button id=iso>Isolate</button> <button id=focusM>Zoom to Muscle</button></div><div id=coach></div><hr><small id=label></small><p id=desc></p><div id=moves></div></article></div></main><dialog id=weekly><div id=shell5><div class=line5><strong>Training Log</strong><button id=closeWeek>Close ×</button></div><div id=nav5><button data-page="log">Workout</button><button data-page="plans">Routines</button><button data-page="history">History</button><button data-page="stats">Volume</button></div><div id=workview></div><div class=line5><span id=status5></span><button id=export5>Export Data</button></div></div></dialog>
-<footer><button id=share102>Copy Link</button><button id=credits102>Credits</button></footer>
-<dialog id=creditPanel102><form method=dialog><button style="float:right">Close ×</button></form><h2>Credits</h2><p><span>Adapted geometry · <a href="https://github.com/Z-Anatomy/Unity-app_Z-Anatomy#license">Z-Anatomy & contributors</a> / BodyParts3D · stylized training model · proportions modified · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></p><p><span>Exercise associations from the training database</span></p></dialog>
+
 <div id=notice102 hidden role=status></div>
 <script src="config.js"></script><script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js"></script><script async src="https://accounts.google.com/gsi/client"></script><script src="baked92.js"></script><script src="motion93.js"></script><script src="rig94.js"></script><script src="studies94.js"></script><script src="geometry94.js"></script><script src="capture94.js"></script><script src="lab10.js"></script><script src="body98.js"></script><script src="loads10.js"></script><script src="torque96.js"></script><script src="atlas6.js"></script><script>
 
@@ -595,11 +589,12 @@ function details(){
  $('add').onclick=()=>{if(!cloud.enter())return;let n=+$('nsets').value;if(!Number.isInteger(n)||n<1||n>20){$('note').textContent='Enter 1–20 whole sets.';return}let total=tracker.add(id,n,lastDay);$('note').textContent='Added '+n+' sets on '+lastDay+' · '+total+' planned that day'}
 
  }else{box.textContent='Reference only · Blue shows linked muscles. No coaching or set totals for this movement. '+exercise[1]}
- movementUI(id);links102.sync()
+ movementUI(id);if(exercise)cameraHome103=[angle,tilt,z,center.slice()];links102.sync()
  xs.forEach(x=>btn(moves,(limited.has(ex.indexOf(x))?'':still.has(ex.indexOf(x))?'◇ ':'▶ ')+x[0],()=>openMove(ex.indexOf(x)),exercise===x,presets[ex.indexOf(x)]?(presets[ex.indexOf(x)].p.includes(sel)?'Primary':'Secondary')+' · '+x[4]:'Reference only'))
 }
 let lastDay='Mon'
 $('returnM').onclick=()=>selectM(sel,true)
+let cameraHome103
 let vivid=false,pristine102=true
 palette.onclick=()=>{vivid=!vivid;palette.classList.toggle('on',vivid);palette.setAttribute('aria-pressed',String(vivid));links102.sync();draw()}
 const tones=colors.map(h=>h.match(/../g).map(c=>parseInt(c,16)/255))
@@ -787,7 +782,7 @@ function loadGear(name){
  fit=name==='Bodyweight'?1:Math.min(1,1.22*size/Math.hypot(...extent))
  gearHome();let scroll=$('eqList').scrollLeft;gearList();$('eqList').scrollLeft=scroll;gearDetails();draw();links102.sync()
 }
-function gearHome(){angle=typeSide(item)?1.04:-.58;tilt=-.28;z=1;hint.textContent=item==='Bodyweight'?'No equipment required':'Drag to rotate · Scroll or use + / − to zoom'}
+function gearHome(){angle=typeSide(item)?1.04:-.58;tilt=-.28;z=1;hint.textContent=item==='Bodyweight'?'No equipment required':'Drag to rotate · Pinch or use + / − to zoom'}
 function typeSide(n){return kind(n)==='Cardio'||n.includes('Bench')||n.includes('Leg Press')||n.includes('Hack')||n.includes('Row Machine')||n==='Weight Plate'||n==='Ab Wheel'||n==='Lat Pulldown Machine'}
 function renderGear(){
  g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT)
@@ -906,7 +901,7 @@ const heat97=model?.head&&!pick?dynamics97.update(id):null
 const heat96=heat97===false&&loads98.update(id)===false?torque96.update(model):heat97||null
 if(model?.head){readout9(model,id);lab94.tick(lengths)}
 if(model)g.uniformMatrix4fv(loc('joints[0]'),false,model.bones)
-let scale=z*(model?.74:1)*Math.min(.89,1.92*c.width/c.height)/(1+(isolated?0:gap.value*.00165));g.uniform4f(loc('view'),angle,tilt,scale*c.height/c.width,scale);g.uniform3fv(loc('center'),center);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);let color=loc('col')
+let scale=z*(model?.74:1)*Math.min(innerWidth<=850&&!model?.98:.89,1.92*c.width/c.height)/(1+(isolated?0:gap.value*.00165));g.uniform4f(loc('view'),angle,tilt,scale*c.height/c.width,scale);g.uniform3fv(loc('center'),center);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);let color=loc('col')
 let spacing=isolated||model?0:Number(gap.value)/100,ctr=loc('center')
 objects.forEach(({vao,k,count,lo,hi},i)=>{if(isolated&&k!=sel)return
 if(id===150&&(i<263||i>270))return
@@ -929,19 +924,53 @@ if(heat96?.ids.includes(i))rgb=heat96.color
 g.uniform3fv(color,rgb);g.bindVertexArray(vao);g.drawElements(g.TRIANGLES,count,g.UNSIGNED_SHORT,0)})
 if(model){g.uniform1f(curlLoc,0);g.uniform1i(region,0);if(!pick)drawProps(model,id,color)}
 }
-let start
-c.onpointerdown=e=>{c.setPointerCapture(e.pointerId);start=[e.clientX,e.clientY,angle,tilt]}
-c.onpointermove=e=>{if(!start)return;angle=start[2]+(e.clientX-start[0])*.012;tilt=Math.max(-1.5,Math.min(1.5,start[3]+(e.clientY-start[1])*.009));draw()}
-c.onpointercancel=()=>start=null
-c.onpointerup=e=>{if(!start)return;let tap=Math.hypot(e.clientX-start[0],e.clientY-start[1])<5;start=null;if(tap&&ready&&!gear){draw(true);let a=new Uint8Array(4);g.readPixels(e.offsetX*c.width/c.clientWidth,c.height-1-e.offsetY*c.height/c.clientHeight,1,1,g.RGBA,g.UNSIGNED_BYTE,a);let o=objects[a[0]+256*a[1]-1];if(o&&o.k>=0&&(exercise||o.k!==sel))selectM(o.k,false);hint.textContent=o?o.name:'Drag to rotate · Tap a muscle';draw()}}
+// Pointer capture keeps a pinch on the canvas even when a finger crosses a button.
+const fingers103=new Map()
+let drag103=null,pinch103=null
+function span103(){
+ const [a,b]=fingers103.values()
+ return Math.max(1,Math.hypot(a.x-b.x,a.y-b.y))
+}
+function anchor103(){
+ drag103=null;pinch103=null
+ if(fingers103.size===1)drag103={...fingers103.values().next().value,angle,tilt}
+ if(fingers103.size===2)pinch103={span:span103(),z}
+}
+c.onpointerdown=e=>{
+ if(e.button!==0)return
+ c.setPointerCapture(e.pointerId)
+ fingers103.set(e.pointerId,{x:e.clientX,y:e.clientY,tap:true})
+ if(fingers103.size>1)for(const point of fingers103.values())point.tap=false
+ anchor103()
+}
+c.onpointermove=e=>{
+ const p=fingers103.get(e.pointerId)
+ if(!p)return
+ p.x=e.clientX;p.y=e.clientY
+ if(pinch103){zoom(pinch103.z*span103()/pinch103.span/z);return}
+ if(!drag103)return
+ const dx=p.x-drag103.x,dy=p.y-drag103.y
+ if(Math.hypot(dx,dy)>=5)p.tap=false
+ angle=drag103.angle+dx*.012
+ tilt=Math.max(-1.5,Math.min(1.5,drag103.tilt+dy*.009));draw()
+}
+c.onpointerup=c.onpointercancel=c.onlostpointercapture=e=>{
+ const p=fingers103.get(e.pointerId)
+ if(!p)return
+ const tap=e.type==='pointerup'&&p.tap&&drag103&&Math.hypot(e.clientX-drag103.x,e.clientY-drag103.y)<5
+ fingers103.delete(e.pointerId);anchor103()
+ if(tap&&ready&&!gear){draw(true);let a=new Uint8Array(4);g.readPixels(e.offsetX*c.width/c.clientWidth,c.height-1-e.offsetY*c.height/c.clientHeight,1,1,g.RGBA,g.UNSIGNED_BYTE,a);let o=objects[a[0]+256*a[1]-1];if(o&&o.k>=0&&(exercise||o.k!==sel))selectM(o.k,false);hint.textContent=o?o.name:'Drag to rotate · Tap a muscle';draw()}}
 function zoom(f){z=Math.max(.7,Math.min(exercise===ex[150]?24:7,z*f));draw()}
 c.onwheel=e=>{e.preventDefault();zoom(e.deltaY>0?.88:1.14)}
 plus.onclick=()=>zoom(1.25);minus.onclick=()=>zoom(.8);front.onclick=()=>{angle=tilt=0;draw()};back.onclick=()=>{angle=Math.PI;tilt=0;draw()}
 gap.oninput=()=>{level.textContent=gap.value+'%';if(isolated){isolated=false;home();details()}draw()}
-reset.onclick=()=>{isolated=false;gap.value=0;level.textContent='0%';home();split.selectedIndex=0;q.value='';selectM(1,false);pristine102=true;links102.sync();draw();hint.textContent='Drag to rotate · Tap a muscle'}
+reset.onclick=()=>{
+ if(gear){gearHome();draw();return}
+ if(exercise&&cameraHome103){[angle,tilt,z,center]=cameraHome103;draw();return}
+ isolated=false;gap.value=0;level.textContent='0%';home();split.selectedIndex=0;q.value='';selectM(1,false);pristine102=true;links102.sync();draw();hint.textContent='Drag to rotate · Tap a muscle'}
 iso.onclick=()=>{isolated=!isolated;hint.textContent=isolated?groups[sel][1]:'Drag to rotate · Tap a muscle';exercise=null;if(isolated){gap.value=0;level.textContent="0%";focus();}else{center=[0,0,0];z=1}details();draw()}
 focusM.onclick=()=>{gap.value=0;level.textContent='0%';focus();draw()};q.oninput=listing;split.onchange=()=>{listing();draw()};window.onresize=resize
 c.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;hint.textContent='Restoring 3D view…'});c.addEventListener('webglcontextrestored',()=>{objects.length=0;parts=[];P=g.createProgram();init().then(()=>{if(gear)loadGear(item)})});window.addEventListener('DOMContentLoaded',()=>init().catch(e=>{hint.textContent=e.message;console.error(e)}))
 window.addEventListener('DOMContentLoaded',cloud.boot)
-</script><script src="mobile102.js"></script><script src="links102.js"></script></html>
+</script><script src="mobile103.js"></script><script src="links103.js"></script></html>
 
