@@ -46,7 +46,12 @@ header{background:#0A1013;padding-block:4px;flex-wrap:nowrap}
  body.equipment main:not([data-panel="browse"]) #gearPanel,
  body.equipment main:not([data-panel="guide"]) #eqInfo{display:none}
 }
-</style><header><a href="/" aria-label="GymBruh home" style="min-width:0"><img class=brand10 src="gymbruh_logo.svg" width=170 height=64 alt="GymBruh"></a><span>V10.10 / Atlas</span><div class=row><button id=ask107 aria-label="Open Dracielite chat" title="Dracielite"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H10l-6 4v-4H3V4Z M7 8h10M7 12h6"/></svg><span>Dracielite</span></button><button id=openWeek>Weekly Plan</button><button id=account6>Sign In</button><button id=installButton aria-label="Install GymBruh" title="Install GymBruh"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button></div></header>
+</style><style>
+#preview11:not([hidden]){display:flex;position:absolute;bottom:44px;left:50%;transform:translateX(-50%);width:min(335px,94%);padding:5px;background:#0d1619e8;border-radius:14px;gap:8px;z-index:5}
+#preview11 input{flex:1;min-width:0;accent-color:var(--lime)}
+#preview11 button{min-width:58px;min-height:38px}
+@media(max-width:850px){#preview11:not([hidden]){bottom:9px}#preview11:not([hidden])~#hint{display:none}}
+</style><header><a href="/" aria-label="GymBruh home" style="min-width:0"><img class=brand10 src="gymbruh_logo.svg" width=170 height=64 alt="GymBruh"></a><span>V10.11 / Atlas</span><div class=row><button id=ask107 aria-label="Open Dracielite chat" title="Dracielite"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H10l-6 4v-4H3V4Z M7 8h10M7 12h6"/></svg><span>Dracielite</span></button><button id=openWeek>Weekly Plan</button><button id=account6>Sign In</button><button id=installButton aria-label="Install GymBruh" title="Install GymBruh"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button></div></header>
 <dialog id=install101 aria-labelledby=installTitle>
 <button id=closeInstall aria-label="Close installation help">×</button>
 <img src="icon-192.png" width=56 height=56 alt="">
@@ -71,9 +76,13 @@ header{background:#0A1013;padding-block:4px;flex-wrap:nowrap}
 </div></div>
 <div hidden id=view101></div>
 <aside id=gearPanel><small>Equipment Index</small><input id=eqQ placeholder="Equipment or Exercise" aria-label="Equipment or Exercise"><select id=eqType aria-label="Equipment category"><option>All Categories</option></select><div id=eqList></div></aside><aside id=muscles><label class=spread>Muscle Spacing <output id=level>0%</output><input id=gap type=range min=0 max=100 value=0></label><small>Muscle Index</small><input id=q placeholder="Muscle or Exercise" aria-label="Search muscles or exercises"><select id=split aria-label="Training split"><option>All Muscles</option><option>Push</option><option>Pull</option><option>Legs</option><option>Core</option></select><div id=list></div></aside>
-<section><div hidden id=noneGear><strong>Bodyweight</strong><p>Use your own body as resistance.</p></div><canvas id=c></canvas><div id=camera103 role=group aria-label="Camera controls"></div><div id=transport hidden></div><nav><button id=front>Front</button><button id=back>Back</button><button id=minus aria-label="Zoom out">−</button><button id=plus aria-label="Zoom in">+</button><button id=palette aria-pressed=false>Color</button><button id=reset>Reset</button></nav><div class=hint id=hint>Loading anatomy…</div></section>
-<div id=right><div id=tabs><button class=on id=bodyTab>Anatomy</button><button disabled id=gearTab>Equipment</button></div><div id=eqInfo><small id=eqKind></small><h1 id=eqName></h1><p>Illustrative model · Select an exercise to view its muscles.</p><hr><small id=eqCount></small><div id=eqMoves></div></div><article id=guide101><select id=pilots9 aria-label="3D Motion Studies" disabled><option value="">V10.10 · 228 Exercises</option></select><div id=study9 hidden><button class=selected105 data-love="-1" hidden></button><div class=row><span id=joint9></span><b class=lime id=deg9></b><button id=side9>Side View</button></div><div class=row><span id=mechanism9></span><b class=lime id=travel9></b></div><div class=row style="margin-top:10px"><button id=prev9 aria-label="Previous frame">−1</button><span style="font-variant-numeric:tabular-nums" id=frame9></span><button id=next9 aria-label="Next frame">+1</button></div><p id=studyNote>Model estimates · Technique not independently validated</p></div><details id=lab94 hidden>
+<section><div hidden id=noneGear><strong>Bodyweight</strong><p>Use your own body as resistance.</p></div><canvas id=c></canvas><div id=camera103 role=group aria-label="Camera controls"></div><div id=transport hidden></div><nav><button id=front>Front</button><button id=back>Back</button><button id=minus aria-label="Zoom out">−</button><button id=plus aria-label="Zoom in">+</button><button id=palette aria-pressed=false>Color</button><button id=reset>Reset</button></nav><div id="preview11" hidden><button id="run11">Play</button><input aria-label="Equipment motion" id="seek11" type="range" min="0" max="120" value="0"><button id="rate11">1×</button></div><div class=hint id=hint>Loading anatomy…</div></section>
+<div id=right><div id=tabs><button class=on id=bodyTab>Anatomy</button><button disabled id=gearTab>Equipment</button></div><div id=eqInfo><small id=eqKind></small><h1 id=eqName></h1><p>Illustrative model · Select an exercise to view its muscles.</p><hr><small id=eqCount></small><div id=eqMoves></div></div><article id=guide101><select id=pilots9 aria-label="3D Motion Studies" disabled><option value="">V10.11 · 228 Exercises</option></select><div id=study9 hidden><button class=selected105 data-love="-1" hidden></button><div class=row><span id=joint9></span><b class=lime id=deg9></b><button id=side9>Side View</button></div><div class=row><span id=mechanism9></span><b class=lime id=travel9></b></div><div class=row style="margin-top:10px"><button id=prev9 aria-label="Previous frame">−1</button><span style="font-variant-numeric:tabular-nums" id=frame9></span><button id=next9 aria-label="Next frame">+1</button></div><p id=studyNote>Model estimates · Technique not independently validated</p></div><details id=lab94 hidden>
 <summary>Motion Lab <span>OpenSim 4.6</span></summary>
+<details id="sens11" ontoggle="if(ready)draw()"><summary>Joint sensitivity</summary>
+<p>Estimated hand or toe displacement in mm per degree around each world axis. Each joint moves independently with the rest of the chain held rigid. These values describe geometry only.</p>
+<select id="side11" aria-label="Body side" onchange="draw()"><option value="0">Right</option><option value="1">Left</option></select>
+<table style="width:100%;text-align:right;font-variant-numeric:tabular-nums"><thead><tr><th>Joint</th><th>X</th><th>Y</th><th>Z</th></tr></thead><tbody id="jac11"></tbody></table></details>
 <select id=which94 aria-label="Joint to compare"></select>
 <section id=loads98 hidden><label><input id=use98 type=checkbox checked onchange="draw()"> <strong>3D Load Study</strong></label>
 <div id=study98><p id=mode98></p><label style="display:block;margin:8px 0">Body Mass (kg) · <b id="massBodyVal98">70</b><input type=range min=40 max=150 value=70 step=1 id=massBody98 oninput="draw()" style="display:block;width:100%;accent-color:#C8FF3E"></label><label style="display:block;margin:8px 0">Reference Rep (s) · <b id="periodVal98">4</b><input type=range min=2 max=10 value=4 step=0.5 id=period98 oninput="draw()" style="display:block;width:100%;accent-color:#C8FF3E"></label><div class=stats94><div>Body COM Speed<b id=speed98></b></div><div>Vertical Support*</div><b id=support98></b></div>
@@ -119,7 +128,7 @@ Equivalent Force at Selected Joint <b id=force97 style="color:#C8FF3E"></b>
 </details><button id=returnM hidden>← Muscle Guide</button><br><small id=tag></small><h1 id=titleM></h1><p id=latin></p><div id=toolsM><button id=iso>Isolate</button> <button id=focusM>Zoom to Muscle</button></div><div id=coach></div><hr><small id=label></small><p id=desc></p><div id=moves></div></article></div></main><dialog id=weekly><div id=shell5><div class=line5><strong>Training Log</strong><button id=logChat107>Dracielite</button><button id=closeWeek>Close ×</button></div><div id=nav5><button data-page="log">Workout</button><button data-page="plans">Routines</button><button data-page="history">History</button><button data-page="stats">Volume</button></div><div id=workview></div><div class=line5><span id=status5></span><button id=export5>Export Data</button></div></div></dialog>
 
 <div id=notice102 hidden role=status></div>
-<script src="config.js"></script><script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js"></script><script async src="https://accounts.google.com/gsi/client"></script><script src="baked92.js"></script><script src="motion93.js"></script><script src="rig1010.js"></script><script src="studies1010.js"></script><script src="geometry94.js"></script><script src="capture94.js"></script><script src="lab10.js"></script><script src="body98.js"></script><script src="loads10.js"></script><script src="torque96.js"></script><script src="atlas6.js"></script><script>
+<script src="config.js"></script><script defer src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.1/dist/umd/supabase.js"></script><script async src="https://accounts.google.com/gsi/client"></script><script src="baked92.js"></script><script src="motion93.js"></script><script src="rig1011.js"></script><script src="studies1011.js"></script><script src="geometry94.js"></script><script src="capture94.js"></script><script src="lab10.js"></script><script src="body98.js"></script><script src="loads10.js"></script><script src="torque96.js"></script><script src="atlas6.js"></script><script>
 
 const $=s=>document.getElementById(s),g=c.getContext('webgl2',{antialias:true});let P=g&&g.createProgram()
 function shader(type,text){let s=g.createShader(type);g.shaderSource(s,'#version 300 es\n'+text);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))throw Error(g.getShaderInfoLog(s));g.attachShader(P,s)}
@@ -667,7 +676,7 @@ function tri(color,a,b,c){
  let arr=batches[color]??=[]
  for(let p of [a,b,c])arr.push(...p,...N.map(x=>x/l))
 }
-if(model){attachments(model,id,rod);return batches}
+if(model){attachments(model,id,rod,box);return batches}
 function rod(a,b,r=.035,C=steel,N=16){
  if(a.every((v,j)=>v===b[j]))return
  let d=b.map((x,i)=>x-a[i]),L=Math.hypot(...d),h=Math.hypot(d[0],d[1]),u=h?[d[1]/h,-d[0]/h,0]:[1,0,0],v=[-d[2]*u[1]/L,d[2]*u[0]/L,(d[0]*u[1]-d[1]*u[0])/L]
@@ -805,10 +814,62 @@ else{
 return batches
 }
 
+// Both modes use the same rig, track and attachment renderer.
+const demos11={
+ 'Barbell':168,'Dumbbell':35,'EZ Bar':94,'Trap Bar':83,'Cable Machine':11,
+ 'Chest Press Machine':16,'Pec Deck Machine':17,'Shoulder Press Machine':36,
+ 'Lateral Raise Machine':40,'Lat Pulldown Machine':67,'Seated Row Machine':76,
+ 'Dip Machine':112,'Biceps Curl Machine':104,'Triceps Extension Machine':113,
+ 'Leg Press Machine':172,'Hack Squat Machine':171,'Leg Curl Machine':186,
+ 'Leg Extension Machine':173,'Hip Abduction Machine':157,'Hip Adduction Machine':158,
+ 'Stationary Bike':220,'Assault Bike':221,'Smith Machine':170,'Ab Wheel':141,
+ 'Battle Ropes':206,'Jump Rope':225,'Hand Gripper':119,'Landmine':20,
+ 'Ab Crunch Machine':123,'Calf Raise Machine':188,'Seated Calf Raise Machine':189,
+ 'Glute Kickback Machine':156,'Elliptical Trainer':222,'Neck Harness':90,
+ 'Treadmill':217,'Sled':205,'Rowing Machine':223,'Ski Erg':226
+}
+let preview11=null
+function stop11(){
+ if(preview11)cancelAnimationFrame(preview11.frame)
+ preview11=null;$('preview11').hidden=true
+}
+function previewGear11(id){
+ const lo=[Infinity,Infinity,Infinity],hi=lo.map(x=>-x)
+ for(let j=0;j<=24;j++){
+  for(const [a,b,r] of Object.values(frame93(id,j/24).parts))for(const p of [a,b])for(let k=0;k<3;k++){
+   lo[k]=Math.min(lo[k],p[k]-r);hi[k]=Math.max(hi[k],p[k]+r)
+  }
+ }
+ const size=Math.max(...sub(hi,lo))
+ if(!Number.isFinite(size)||size<=0)return false
+ const demo=preview11={id,center:mul(add(lo,hi),.5),size,phase:0,speed:1,frame:0}
+ const run=$('run11'),seek=$('seek11'),rate=$('rate11')
+ $('preview11').hidden=false;run.textContent='Play';seek.value=0;rate.textContent='1×'
+ let last=0
+ function pause(){cancelAnimationFrame(demo.frame);last=demo.frame=0;run.textContent='Play'}
+ function tick(now){
+  if(!gear||demo!==preview11||!ready)return pause()
+  if(last)demo.phase=(demo.phase+Math.min(now-last,100)*demo.speed/4200)%1
+  last=now;seek.value=Math.round(demo.phase*120);draw()
+  demo.frame=requestAnimationFrame(tick)
+ }
+ run.onclick=()=>{
+  if(demo.frame)return pause()
+  run.textContent='Pause';demo.frame=requestAnimationFrame(tick)
+ }
+ seek.oninput=()=>{pause();demo.phase=seek.value/120;draw()}
+ rate.onclick=()=>{demo.speed=demo.speed===1?.5:demo.speed===.5?.25:1;rate.textContent=demo.speed+'×'}
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)run.click()
+ return true
+}
 function loadGear(name){
+ stop11()
  item=name
  for(let p of parts){g.deleteBuffer(p.buf);g.deleteVertexArray(p.vao)}
  parts=[]
+ if(demos11[name]!=null&&previewGear11(demos11[name])){
+  fit=1
+ }else{
  let batches=build(name),lo=[Infinity,Infinity,Infinity],hi=lo.map(x=>-x)
  for(let arr of Object.values(batches))for(let i=0;i<arr.length;i+=6)for(let j=0;j<3;j++){lo[j]=Math.min(lo[j],arr[i+j]);hi[j]=Math.max(hi[j],arr[i+j])}
  let mid=lo.map((v,j)=>(v+hi[j])/2),extent=hi.map((v,j)=>v-lo[j]),size=Math.max(...extent)
@@ -819,11 +880,22 @@ function loadGear(name){
  parts.push({vao,buf,count:arr.length/6,col:hex.match(/../g).map(x=>parseInt(x,16)/255)})
  }
  fit=name==='Bodyweight'?1:Math.min(1,1.22*size/Math.hypot(...extent))
+ }
  gearHome();let scroll=$('eqList').scrollLeft;gearList();$('eqList').scrollLeft=scroll;gearDetails();draw();links102.sync()
 }
 function gearHome(){angle=typeSide(item)?1.04:-.58;tilt=-.28;z=1;hint.textContent=item==='Bodyweight'?'No equipment required':'Drag to rotate · Pinch or use + / − to zoom'}
 function typeSide(n){return kind(n)==='Cardio'||n.includes('Bench')||n.includes('Leg Press')||n.includes('Hack')||n.includes('Row Machine')||n==='Weight Plate'||n==='Ab Wheel'||n==='Lat Pulldown Machine'}
 function renderGear(){
+ if(preview11){
+  const {id,center,size,phase}=preview11
+  const model=frame93(id,phase),scale=1.42*z*Math.min(1,c.width/c.height)/size
+  g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT)
+  g.uniform1i(g.getUniformLocation(P,'region'),0)
+  g.uniform4f(g.getUniformLocation(P,'view'),angle,tilt,scale*c.height/c.width,scale)
+  g.uniform3fv(g.getUniformLocation(P,'center'),center)
+  drawProps({...model,displayOnly:true},id,g.getUniformLocation(P,'col'))
+  return
+ }
  g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT)
  let scale=.76*z*fit*Math.min(1,c.width/c.height)
  g.uniform4f(g.getUniformLocation(P,'view'),angle,tilt,scale*c.height/c.width,scale)
@@ -843,6 +915,7 @@ function gearList(){
 }
 function gearDetails(){
  $("eqInfo").scrollTop=0;
+ $("eqInfo").querySelector('p').textContent=preview11?'Motion preview · '+ex[preview11.id][0]:'Illustrative model · Select an exercise to view its muscles.' 
  let xs=related(item)
  $('eqName').textContent=item;$('eqKind').textContent=kind(item)
  $('eqCount').textContent=xs.length+' linked exercise'+(xs.length===1?'':'s')
@@ -862,7 +935,7 @@ function setMode(on){mobile101.close();
  document.body.classList.toggle('equipment',on)
  $('bodyTab').classList.toggle('on',!on);$('gearTab').classList.toggle('on',on)
  if(on){savedCamera=[angle,tilt,z,hint.textContent];loadGear(item)}
- else{[angle,tilt,z,hint.textContent]=savedCamera;$('noneGear').hidden=true}
+ else{stop11();[angle,tilt,z,hint.textContent]=savedCamera;$('noneGear').hidden=true}
  resize()
 }
 $('eqQ').oninput=gearList;$('eqType').onchange=gearList
@@ -927,6 +1000,24 @@ ready=true;hint.textContent='Drag to rotate  ·  Tap a muscle  ·  Scroll to zoo
 links102.start();window.dispatchEvent(new Event('atlas-ready'))
 }
 function resize(){let d=Math.min(devicePixelRatio,2);c.width=c.clientWidth*d;c.height=c.clientHeight*d;g.viewport(0,0,c.width,c.height);draw()}
+function sensitivity11(model){
+ if(!$('lab94').open||!$('sens11').open)return
+ const p=model.sides[+$('side11').value]
+ const rows=['Shoulder','Elbow','Wrist','Hip','Knee','Ankle']
+ const body=$('jac11')
+ if(!body.rows.length)for(const label of rows){
+  const row=body.insertRow();row.insertCell().textContent=label
+  for(let j=0;j<3;j++)row.insertCell()
+ }
+ // Translational Jacobian column for a revolute joint = axis × lever.
+ rows.forEach((name,i)=>{
+  const lever=sub(i<3?p.hand:p.toe,p[name.toLowerCase()])
+  for(let j=0;j<3;j++){
+   const value=Math.hypot(lever[(j+1)%3],lever[(j+2)%3])*1000*rad
+   body.rows[i].cells[j+1].textContent=value.toFixed(1)
+  }
+ })
+}
 function draw(pick=false){if(gear)return renderGear()
 if(!ready)return
 
@@ -939,7 +1030,8 @@ const lengths=model?lab94.angles(model):null, shortening=lengths?lab94.shortenin
 if(!pick)loads98.select(id)
 const heat97=model?.head&&!pick?dynamics97.update(id):null
 const heat96=heat97===false&&loads98.update(id)===false?torque96.update(model):heat97||null
-if(model?.head){readout9(model,id);lab94.tick(lengths)}
+if(model?.head){if(!pick)sensitivity11(model);readout9(model,id);lab94.tick(lengths)}
+if(model)g.uniform4fv(loc('rotation11[0]'),rotations11(model.bones))
 if(model)g.uniformMatrix4fv(loc('joints[0]'),false,model.bones)
 let scale=z*(model?.74:1)*Math.min(innerWidth<=850&&!model?.98:.89,1.92*c.width/c.height)/(1+(isolated?0:gap.value*.00165));g.uniform4f(loc('view'),angle,tilt,scale*c.height/c.width,scale);g.uniform3fv(loc('center'),center);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT);let color=loc('col')
 let spacing=isolated||model?0:Number(gap.value)/100,ctr=loc('center')
