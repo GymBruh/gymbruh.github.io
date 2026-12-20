@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 360 390">
+<defs>
+ <pattern id="tile" width="38" height="38" patternUnits="userSpaceOnUse" patternTransform="rotate(28)"><path fill="#1e3438" stroke="#13262b" d="M0 0h38v38H0z"/><path fill="#294246" d="M1 1h36v1H1z"/><path stroke="#496065" opacity=".6" d="M8 12h1m15 9h1m-14 9h1m20-24h1"/></pattern>
+ <pattern id="stripe" width="12" height="8" patternUnits="userSpaceOnUse" patternTransform="skewX(-32)"><path fill="#dfaa58" d="M0 0h6v8H0z"/></pattern>
+ <linearGradient id="iron"><stop stop-color="#50636c"/><stop offset=".38" stop-color="#e0eff1"/><stop offset=".6" stop-color="#94b0ba"/><stop offset="1" stop-color="#33474f"/></linearGradient>
+ <linearGradient id="rubber" x2="0" y2="1"><stop stop-color="#74848f"/><stop offset=".25" stop-color="#344553"/><stop offset=".68" stop-color="#0b1520"/><stop offset="1" stop-color="#435464"/></linearGradient>
+ <linearGradient id="track" x2=".7" y2="1"><stop stop-color="#ee8752"/><stop offset=".5" stop-color="#cd5939"/><stop offset="1" stop-color="#fa9a50"/></linearGradient>
+ <radialGradient id="shade"><stop offset=".52" stop-opacity="0"/><stop offset="1" stop-color="#020c11" stop-opacity=".5"/></radialGradient>
+ <path id="lane" d="M-35 405Q65 396 74 332C87 260 267 324 268 246S94 228 92 150 263 131 270 56Q274 8 392 -15"/>
+ <g id="weight" stroke="#081521" stroke-width="1.6"><rect x="-39" y="-5" width="78" height="10" rx="3" fill="url(#iron)"/>
+ <g id="plate"><rect x="13" y="-21" width="13" height="42" rx="4" fill="url(#rubber)"/><rect x="25" y="-16" width="9" height="32" rx="3" fill="url(#rubber)"/><path stroke="#aff44c" d="M21-18v36"/></g><use xlink:href="#plate" transform="scale(-1 1)"/></g>
+ <g id="bell"><path stroke="#09141e" stroke-width="13" fill="none" d="M-10 2Q-28-25 0-25T10 2"/><path stroke="#839caa" stroke-width="3" fill="none" d="M-18-10Q-21-28 0-28T18-10"/><path d="M-14 24C-39-16 39-16 14 24Z" fill="url(#rubber)" stroke="#07101a" stroke-width="2"/><circle cy="10" r="9" fill="#c4f563"/><text y="13" text-anchor="middle" font-family="Arial" font-weight="bold" font-size="9">16</text></g>
+ <g id="disc"><circle r="26" fill="#102023"/><circle cy="-5" r="25" fill="#378679" stroke="#6aba9b" stroke-width="2"/><circle cy="-5" r="19" fill="#165149" stroke="#123837" stroke-width="2"/><circle cy="-5" r="8" fill="#102026" stroke="#bac8c3" stroke-width="4"/><path stroke="#7acad0" stroke-width="3" d="M-12-14l4-3M9 7l4-4"/></g>
+</defs>
+<path fill="url(#tile)" d="M0 0H360V390H0Z"/>
+<path fill="none" stroke="#759695" opacity=".42" stroke-width="2" d="M13 0v390M347 0v390M0 12h360M0 378h360"/>
+<path fill="url(#stripe)" d="M16 13h79v6H16zm249 358h79v6h-79z"/>
+<g fill="none"><use xlink:href="#lane" stroke="#09171b" stroke-width="53" transform="translate(0 5)"/><use xlink:href="#lane" stroke="#743e32" stroke-width="50"/><use xlink:href="#lane" stroke="url(#track)" stroke-width="46"/><use xlink:href="#lane" stroke="#ffdb9c" stroke-width="39"/><use xlink:href="#lane" stroke="url(#track)" stroke-width="36"/><use xlink:href="#lane" stroke="#ffe2a6" stroke-width="2" stroke-dasharray="9 6"/></g>
+<path fill="url(#shade)" d="M0 0H360V390H0Z"/>
+<g fill="#08151a" opacity=".8"><ellipse cx="53" cy="68" rx="40" ry="16"/><ellipse cx="316" cy="169" rx="27" ry="11"/><ellipse cx="39" cy="268" rx="27" ry="14"/><ellipse cx="301" cy="347" rx="49" ry="14"/></g>
+<use xlink:href="#weight" transform="translate(50 54) rotate(-24)"/>
+<use xlink:href="#bell" transform="translate(318 148) rotate(13)"/>
+<use xlink:href="#disc" transform="translate(40 252) scale(.94 .8)"/>
+<g transform="translate(295 331) rotate(24)"><rect x="-49" y="-25" width="98" height="54" rx="5" fill="#0b1d25"/><rect x="-49" y="-29" width="98" height="54" rx="5" fill="#285879" stroke="#558fab"/><path stroke="#5489a4" stroke-dasharray="3 4" d="M-42-23h83M-42 19h83"/><use xlink:href="#weight" transform="rotate(-38) scale(.87)"/></g>
+</svg>
