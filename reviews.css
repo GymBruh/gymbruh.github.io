@@ -1,0 +1,22 @@
+#reviews13{width:min(460px,94vw);max-height:88dvh;padding:clamp(15px,4vw,26px);background:radial-gradient(ellipse at top right,#29412d,transparent 50%),#10191a;border:1px solid #465d47;border-radius:22px;color:#f5faf5;overscroll-behavior:contain;box-shadow:0 25px 90px #0009}
+#reviews13::backdrop{background:#030809bc;backdrop-filter:blur(4px)}
+#reviews13 small{font:700 11px monospace;color:#c0ff36;letter-spacing:1.4px}
+#reviews13 h2{font-size:clamp(21px,5vw,29px);letter-spacing:-.04em;margin:14px 0 20px;outline:none}
+#reviews13 .x13{float:right;border-radius:50%;width:36px;height:36px;padding:0;font-size:22px}
+#reviews13 fieldset{margin:14px 0 20px;padding:0;border:none;min-width:0}
+#reviews13 legend{font-weight:650}
+#reviews13 textarea{box-sizing:border-box;width:100%;font:16px system-ui;background:#0c1213;color:white;border:1px solid #394749;border-radius:12px;padding:12px;resize:vertical}
+#reviews13 footer,.stars13{display:flex;gap:5px;margin:10px 0}
+#reviews13 footer button{flex:1;min-height:44px;white-space:normal;padding:8px}
+#reviews13 p,#reviews13 section,#consent13{line-height:1.5;font-size:14px;color:#c1d0cb}
+#reviews13 input[type=checkbox]{width:18px;height:18px;accent-color:#bfff36;vertical-align:middle}
+.stars13 label{flex:1;position:relative;cursor:pointer}
+#reviews13 .stars13 input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.stars13 span{display:grid;place-items:center;height:46px;border-radius:12px;font-size:26px;background:#202c2e;color:#859396}
+.stars13 label:first-child span{font-size:17px}
+.stars13 label:not(:first-child):has(~ label input:checked) span,.stars13 input:checked+span{color:#ffda75;background:#433920}
+.stars13 input:checked+span{box-shadow:inset 0 0 0 2px #ffda75}
+.stars13 input:focus-visible+span{outline:2px solid white}
+#reviews13 blockquote{margin:12px 0;border-radius:16px;padding:18px;background:linear-gradient(120deg,#253532,#172222);border:1px solid #40534c;overflow-wrap:anywhere;font-size:17px;color:white}
+#reviews13 blockquote:before{content:"★★★★★";display:block;letter-spacing:4px;color:#ffda75;margin-bottom:10px}
+@media(prefers-reduced-motion:no-preference){#reviews13[open]{animation:enter13 .18s ease-out}@keyframes enter13{from{opacity:0;transform:translateY(8px)}}}
