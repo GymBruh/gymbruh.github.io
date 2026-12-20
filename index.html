@@ -51,7 +51,19 @@ header{background:#0A1013;padding-block:4px;flex-wrap:nowrap}
 #preview11 input{flex:1;min-width:0;accent-color:var(--lime)}
 #preview11 button{min-width:58px;min-height:38px}
 @media(max-width:850px){#preview11:not([hidden]){bottom:9px}#preview11:not([hidden])~#hint{display:none}}
-</style><header><a href="/" aria-label="GymBruh home" style="min-width:0"><img class=brand10 src="gymbruh_logo.svg" width=170 height=64 alt="GymBruh"></a><span>V10.11.1 / Atlas</span><div class=row><button id=ask107 aria-label="Open Dracielite chat" title="Dracielite"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H10l-6 4v-4H3V4Z M7 8h10M7 12h6"/></svg><span>Dracielite</span></button><button id=openWeek>Weekly Plan</button><button id=account6>Sign In</button><button id=installButton aria-label="Install GymBruh" title="Install GymBruh"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button></div></header>
+</style><style>
+#walk1012{position:fixed;inset:0;width:100%;height:100%;border:0;z-index:2147483646;background:#0b1113;pointer-events:none}
+#tour104[data-edge]{width:min(94vw,410px);padding:15px;border-radius:18px;box-shadow:0 6px 36px #0009;max-height:46dvh}
+#tour104[data-edge] h2{font-size:19px;margin:6px 0}
+#tour104[data-edge] small{font-size:11px;letter-spacing:.04em}
+#tour104[data-edge] p{margin:6px 0;font-size:14px;line-height:1.4}
+#tour104[data-edge] footer{margin-top:10px;flex-wrap:nowrap}
+#tour104[data-edge] button{padding:6px 10px}
+#tour104[data-edge] i{box-shadow:0 0 0 200vmax #03080983}
+#tour104 .progress12{height:3px;background:#31403b;margin-top:10px}
+#tour104 .progress12 div{height:100%;background:#beff39}
+@media(min-width:900px){#tour104[data-edge][data-side=left]{margin-left:22px}#tour104[data-edge][data-side=right]{margin-right:22px}}
+</style><header><a href="/" aria-label="GymBruh home" style="min-width:0"><img class=brand10 src="gymbruh_logo.svg" width=170 height=64 alt="GymBruh"></a><span>V10.12.0 / Atlas</span><div class=row><button id=ask107 aria-label="Open Dracielite chat" title="Dracielite"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 3h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H10l-6 4v-4H3V4Z M7 8h10M7 12h6"/></svg><span>Dracielite</span></button><button id=openWeek>Weekly Plan</button><button id=account6>Sign In</button><button id=installButton aria-label="Install GymBruh" title="Install GymBruh"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg></button></div></header>
 <dialog id=install101 aria-labelledby=installTitle>
 <button id=closeInstall aria-label="Close installation help">×</button>
 <img src="icon-192.png" width=56 height=56 alt="">
@@ -77,7 +89,7 @@ header{background:#0A1013;padding-block:4px;flex-wrap:nowrap}
 <div hidden id=view101></div>
 <aside id=gearPanel><small>Equipment Index</small><input id=eqQ placeholder="Equipment or Exercise" aria-label="Equipment or Exercise"><select id=eqType aria-label="Equipment category"><option>All Categories</option></select><div id=eqList></div></aside><aside id=muscles><label class=spread>Muscle Spacing <output id=level>0%</output><input id=gap type=range min=0 max=100 value=0></label><small>Muscle Index</small><input id=q placeholder="Muscle or Exercise" aria-label="Search muscles or exercises"><select id=split aria-label="Training split"><option>All Muscles</option><option>Push</option><option>Pull</option><option>Legs</option><option>Core</option></select><div id=list></div></aside>
 <section><div hidden id=noneGear><strong>Bodyweight</strong><p>Use your own body as resistance.</p></div><canvas id=c></canvas><div id=camera103 role=group aria-label="Camera controls"></div><div id=transport hidden></div><nav><button id=front>Front</button><button id=back>Back</button><button id=minus aria-label="Zoom out">−</button><button id=plus aria-label="Zoom in">+</button><button id=palette aria-pressed=false>Color</button><button id=reset>Reset</button></nav><div id="preview11" hidden><button id="run11">Play</button><input aria-label="Equipment motion" id="seek11" type="range" min="0" max="120" value="0"><button id="rate11">1×</button></div><div class=hint id=hint>Loading anatomy…</div></section>
-<div id=right><div id=tabs><button class=on id=bodyTab>Anatomy</button><button disabled id=gearTab>Equipment</button></div><div id=eqInfo><small id=eqKind></small><h1 id=eqName></h1><p>Illustrative model · Select an exercise to view its muscles.</p><hr><small id=eqCount></small><div id=eqMoves></div></div><article id=guide101><select id=pilots9 aria-label="3D Motion Studies" disabled><option value="">V10.11.1 · 228 Exercises</option></select><div id=study9 hidden><button class=selected105 data-love="-1" hidden></button><div class=row><span id=joint9></span><b class=lime id=deg9></b><button id=side9>Side View</button></div><div class=row><span id=mechanism9></span><b class=lime id=travel9></b></div><div class=row style="margin-top:10px"><button id=prev9 aria-label="Previous frame">−1</button><span style="font-variant-numeric:tabular-nums" id=frame9></span><button id=next9 aria-label="Next frame">+1</button></div><p id=studyNote>Model estimates · Technique not independently validated</p></div><details id=lab94 hidden>
+<div id=right><div id=tabs><button class=on id=bodyTab>Anatomy</button><button disabled id=gearTab>Equipment</button></div><div id=eqInfo><small id=eqKind></small><h1 id=eqName></h1><p>Illustrative model · Select an exercise to view its muscles.</p><hr><small id=eqCount></small><div id=eqMoves></div></div><article id=guide101><select id=pilots9 aria-label="3D Motion Studies" disabled><option value="">V10.12.0 · 228 Exercises</option></select><div id=study9 hidden><button class=selected105 data-love="-1" hidden></button><div class=row><span id=joint9></span><b class=lime id=deg9></b><button id=side9>Side View</button></div><div class=row><span id=mechanism9></span><b class=lime id=travel9></b></div><div class=row style="margin-top:10px"><button id=prev9 aria-label="Previous frame">−1</button><span style="font-variant-numeric:tabular-nums" id=frame9></span><button id=next9 aria-label="Next frame">+1</button></div><p id=studyNote>Model estimates · Technique not independently validated</p></div><details id=lab94 hidden>
 <summary>Motion Lab <span>OpenSim 4.6</span></summary>
 <details id="sens11" ontoggle="if(ready)draw()"><summary>Joint sensitivity</summary>
 <p>Estimated hand or toe displacement in mm per degree around each world axis. Each joint moves independently with the rest of the chain held rigid. These values describe geometry only.</p>
@@ -332,6 +344,10 @@ function drive(){
  }}).requestAccessToken()
 }
 function boot(){
+ if(window.frameElement?.id==='walk1012'){
+  $('account6').onclick=show
+  return
+ }
  guest()
  $('account6').onclick=show;$('close6').onclick=()=>panel.close()
  $('weekly').onclose=()=>sync(true)
@@ -566,7 +582,32 @@ by('openWeek').onclick=()=>{if(!cloud.enter())return;by('weekly').showModal();go
 window.addEventListener('weekly102',e=>{if(!cloud.enter())return;if(!by('weekly').open)by('weekly').showModal();go(e.detail)})
 by('closeWeek').onclick=()=>by('weekly').close()
 by('export5').onclick=()=>{let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(db,null,2)],{type:'application/json'}));a.download='GymBruh-'+today()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
-return {active107:()=>plan(),custom105(p){if(!by('weekly').open)by('weekly').showModal();editPlan(p)},reset(doc){if(!doc)window.dispatchEvent(new Event("logout107"));queueMicrotask(()=>favourites105.reset(doc));db=doc||{plans:{},logs:{},active:''};metric7="";session=draft=progressId=null;screen=plan()?'log':'plans';selected=today();actions=[];root.replaceChildren()},add(id,n,d){if(!plan()){db.active=newId();db.plans[db.active]=empty('My Routine')}let dayPlan=plan().days[days.indexOf(d)];insert(dayPlan,id,n);save();screen='log';return dayPlan.rows.find(r=>r.id===id).n}}
+return {demoWeek(page,stage){
+ if(window.frameElement?.id!=='walk1012')return
+ const sample=make(0)
+ sample.name='Sample Week'
+ db={plans:{sample},active:'sample',logs:{},favourites:[]}
+ selected=shift(today(),-day(today()))
+ progressId=null;freq=4;preview=0
+ if(!by('weekly').open)by('weekly').showModal()
+ by('status5').textContent='Tutorial · Sample data only'
+ if(page==='plans'){go('plans');return}
+ if(page==='preview'){go('preview');return}
+ editPlan(sample,'sample')
+ if(page==='edit'&&!stage)return
+ const order=root.querySelector('[data-order="1"]')
+ order.value='0';order.dispatchEvent(new Event('change',{bubbles:true}))
+ if(page==='edit')return
+ db.plans.sample=draft;go('log')
+ if(stage>0){
+  const row=root.querySelector('.tick5').parentElement
+  for(const [i,field] of row.querySelectorAll('input').entries()){
+   field.value=i?'8':'20';field.oninput()
+  }
+  if(stage>1)row.querySelector('button').click()
+ }
+ if(page!=='log')go(page)
+ },active107:()=>plan(),custom105(p){if(!by('weekly').open)by('weekly').showModal();editPlan(p)},reset(doc){if(!doc)window.dispatchEvent(new Event("logout107"));queueMicrotask(()=>favourites105.reset(doc));db=doc||{plans:{},logs:{},active:''};metric7="";session=draft=progressId=null;screen=plan()?'log':'plans';selected=today();actions=[];root.replaceChildren()},add(id,n,d){if(!plan()){db.active=newId();db.plans[db.active]=empty('My Routine')}let dayPlan=plan().days[days.indexOf(d)];insert(dayPlan,id,n);save();screen='log';return dayPlan.rows.find(r=>r.id===id).n}}
 })()
 
 
@@ -997,7 +1038,7 @@ objects.push({vao,k,lo,hi,count:t.length,name})}
 if(start9!==weights9.length)throw Error('Atlas and rig mismatch')
 if($('pilots9').disabled)setup9()
 ready=true;hint.textContent='Drag to rotate  ·  Tap a muscle  ·  Scroll to zoom';resize();$("gearTab").disabled=false
-links102.start();window.dispatchEvent(new Event('atlas-ready'))
+if(window.frameElement?.id!=='walk1012')links102.start();window.dispatchEvent(new Event('atlas-ready'))
 }
 function resize(){let d=Math.min(devicePixelRatio,2);c.width=c.clientWidth*d;c.height=c.clientHeight*d;g.viewport(0,0,c.width,c.height);draw()}
 function sensitivity11(model){
@@ -1104,7 +1145,7 @@ iso.onclick=()=>{isolated=!isolated;hint.textContent=isolated?groups[sel][1]:'Dr
 focusM.onclick=()=>{gap.value=0;level.textContent='0%';focus();draw()};q.oninput=listing;split.onchange=()=>{listing();draw()};window.onresize=resize
 c.addEventListener('webglcontextlost',e=>{e.preventDefault();ready=false;hint.textContent='Restoring 3D view…'});c.addEventListener('webglcontextrestored',()=>{objects.length=0;parts=[];P=g.createProgram();init().then(()=>{if(gear)loadGear(item)})});window.addEventListener('DOMContentLoaded',()=>init().catch(e=>{hint.textContent=e.message;console.error(e)}))
 window.addEventListener('DOMContentLoaded',cloud.boot)
-</script><script src="rank106.js"></script><script src="coach106.js"></script><script src="mobile109.js"></script><script src="links109.js"></script><script src="tour109.js"></script><dialog id=chat107 aria-label="Dracielite chat">
+</script><script src="rank106.js"></script><script src="coach1012.js"></script><script src="mobile109.js"></script><script src="links109.js"></script><script src="tour1012.js"></script><dialog id=chat107 aria-label="Dracielite chat">
 <div class=bar107><div><small>GYMBRUH / CHAT</small><h2>Dracielite</h2></div><button id=clear107>Clear</button><button id=exit107 aria-label="Close chat">✕</button></div>
 <div class=modes107><button id=local107>Dracielite</button><button id=gem107>🔒 Gemini</button></div>
 <p id=mode107></p><label id=share107 hidden><input type=checkbox id=week107> Include my routine and set estimates</label>
