@@ -1087,11 +1087,11 @@ function draw(pick=false){if(gear)return renderGear()
 if(!ready)return
 
 let id=ex.indexOf(exercise),phase=cycle*2*Math.PI
-let model=id<0||limited.has(id)?null:frame93(id,lab94.phase(id,cycle))
+const mirror=id<0&&window.motionMirror?.model;let model=mirror||(id<0||limited.has(id)?null:frame93(id,lab94.phase(id,cycle)))
 let loc=s=>g.getUniformLocation(P,s),region=loc('region')
 const curlLoc=loc('curl9');g.uniform2f(loc('detail93'),id,.5-.5*Math.cos(phase))
 g.uniform1i(loc('gripMode'),Number(!!model?.head && (model.gripped||[0,38,66,80,96,105,167].includes(id))))
-const lengths=model?lab94.angles(model):null, shortening=lengths?lab94.shortening(lengths):null
+const lengths=model&&!mirror?lab94.angles(model):null, shortening=lengths?lab94.shortening(lengths):null
 if(!pick)loads98.select(id)
 const heat97=model?.head&&!pick?dynamics97.update(id):null
 const heat96=heat97===false&&loads98.update(id)===false?torque96.update(model):heat97||null
@@ -1119,7 +1119,7 @@ if(shortening){
 }
 if(heat96?.ids.includes(i))rgb=heat96.color
 g.uniform3fv(color,rgb);g.bindVertexArray(vao);g.drawElements(g.TRIANGLES,count,g.UNSIGNED_SHORT,0)})
-if(model){g.uniform1f(curlLoc,0);g.uniform1i(region,0);if(!pick)drawProps(model,id,color)}
+if(model){g.uniform1f(curlLoc,0);g.uniform1i(region,0);if(!pick&&!mirror)drawProps(model,id,color)}
 }
 // Pointer capture keeps a pinch on the canvas even when a finger crosses a button.
 const fingers103=new Map()
@@ -1179,11 +1179,20 @@ if(window===top && location.hostname==='gymbruh.github.io' && window.MB_CONFIG){
  fetch(url+'/rest/v1/rpc/mb_visit',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},body:JSON.stringify({small_screen:innerWidth<=768}),referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{})
 }
 </script><dialog id=chat107 aria-label="Dracielite Alpha chat">
-<div class=bar107><div><small>GYMBRUH / V11.0</small><h2>Dracielite <small style="color:#bcff35;font-size:.55em">ALPHA</small></h2></div><button id=clear107>Clear</button><button id=exit107 aria-label="Close chat">✕</button></div>
+<div class=bar107><div><small>GYMBRUH / V11.1</small><h2>Dracielite <small style="color:#bcff35;font-size:.55em">ALPHA</small></h2></div><button id=clear107>Clear</button><button id=exit107 aria-label="Close chat">✕</button></div>
 <div class=modes107><button id=local107>Dracielite</button><button id=gem107>🔒 Gemini</button></div>
 <p id=mode107></p><label id=share107 hidden><input type=checkbox id=week107> Include my routine and set estimates</label>
 <div id=messages107 role=log aria-live=polite></div>
 <div id=chips107></div>
 <form id=send107><input aria-label="Chat question" maxlength=1500 placeholder="Ask about an exercise…" required autocomplete=off><button class=on>Send</button></form>
-</dialog><script src="chat110.js"></script><link rel="stylesheet" href="calc151.css"><script src="calc152.js"></script><link rel="stylesheet" href="studio16.css"></html>
+</dialog><script src="chat110.js"></script><link rel="stylesheet" href="calc151.css"><script src="calc152.js"></script><link rel="stylesheet" href="studio16.css"><style>
+#mirrorStart,#mirrorPanel{position:absolute;left:12px;top:116px;z-index:5;border:1px solid #69754b;background:#121711f5;color:#c2ff42;border-radius:18px;font:600 13px system-ui;padding:9px 12px}
+#mirrorPanel{width:156px;box-sizing:border-box;padding:8px;font-size:12px;border-radius:14px}
+#mirrorPanel video{width:100%;height:96px;object-fit:contain;transform:scaleX(-1);background:black;border-radius:8px}
+#mirrorPanel div{margin:5px 0}
+#mirrorPanel button{font:600 12px system-ui;padding:6px;color:white;background:#30362b;border-radius:8px;margin-right:3px}
+#mirrorPanel button:last-child{color:#ffb5a9}
+#mirrorStart[hidden],#mirrorPanel [hidden],#mirrorPanel[hidden],body.equipment #mirrorStart{display:none!important}
+@media(max-width:850px){#mirrorStart,#mirrorPanel{left:8px;top:60px;font-size:12px}#mirrorPanel{width:134px;padding:5px}#mirrorPanel video{height:74px}}
+</style><script src="mirror111.js"></script></html>
 
