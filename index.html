@@ -698,6 +698,11 @@ let vivid=false,pristine102=true
 palette.onclick=()=>{vivid=!vivid;palette.classList.toggle('on',vivid);palette.setAttribute('aria-pressed',String(vivid));links102.sync();draw()}
 const tones=colors.map(h=>h.match(/../g).map(c=>parseInt(c,16)/255))
 function shade(k){
+ const live=window.motionMirror
+ if(live?.model&&!exercise&&live.targets.length){
+  const t=live.effort
+  return live.targets.includes(k)?[.73+.27*t,1-.6*t,.2-.1*t]:[.48,.52,.54]
+ }
  if(pristine102&&!vivid&&!exercise&&!split.selectedIndex)return k<0?[.43,.43,.43]:[.73,.73,.73]
  if(k<0)return vivid?[.69,.65,.63]:[.38,.43,.46]
  if(exercise){let r=presets[ex.indexOf(exercise)]
@@ -1179,7 +1184,7 @@ if(window===top && location.hostname==='gymbruh.github.io' && window.MB_CONFIG){
  fetch(url+'/rest/v1/rpc/mb_visit',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},body:JSON.stringify({small_screen:innerWidth<=768}),referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{})
 }
 </script><dialog id=chat107 aria-label="Dracielite Alpha chat">
-<div class=bar107><div><small>GYMBRUH / V11.1</small><h2>Dracielite <small style="color:#bcff35;font-size:.55em">ALPHA</small></h2></div><button id=clear107>Clear</button><button id=exit107 aria-label="Close chat">✕</button></div>
+<div class=bar107><div><small>GYMBRUH / V11.2</small><h2>Dracielite <small style="color:#bcff35;font-size:.55em">ALPHA</small></h2></div><button id=clear107>Clear</button><button id=exit107 aria-label="Close chat">✕</button></div>
 <div class=modes107><button id=local107>Dracielite</button><button id=gem107>🔒 Gemini</button></div>
 <p id=mode107></p><label id=share107 hidden><input type=checkbox id=week107> Include my routine and set estimates</label>
 <div id=messages107 role=log aria-live=polite></div>
@@ -1194,5 +1199,14 @@ if(window===top && location.hostname==='gymbruh.github.io' && window.MB_CONFIG){
 #mirrorPanel button:last-child{color:#ffb5a9}
 #mirrorStart[hidden],#mirrorPanel [hidden],#mirrorPanel[hidden],body.equipment #mirrorStart{display:none!important}
 @media(max-width:850px){#mirrorStart,#mirrorPanel{left:8px;top:60px;font-size:12px}#mirrorPanel{width:134px;padding:5px}#mirrorPanel video{height:74px}}
-</style><script src="mirror111.js"></script></html>
+#mirrorPanel{max-height:calc(100% - 130px);overflow:auto;overscroll-behavior:contain}
+#mirrorCoach{display:grid;gap:5px;margin-top:6px;text-align:left;color:#eef4ee}
+#mirrorCoach select{width:100%;min-width:0;background:#21291d;color:white;padding:5px 1px;font:600 12px system-ui;border:1px solid #677552;border-radius:6px}
+#mirrorCoach strong{font-size:18px;color:#bcff35}
+#mirrorCoach pre{font:12px/1.3 monospace;margin:0}
+#mirrorCoach small{font:11px/1.25 system-ui;color:#d1dfbd}
+#mirrorCoach span{color:#ffcf83}
+#mirrorCoach button:last-child{color:#ddd}
+@media(max-width:850px){#mirrorPanel{max-height:calc(100% - 72px);width:140px}#mirrorPanel video{height:58px}}
+</style><script src="mirror112.js"></script></html>
 
