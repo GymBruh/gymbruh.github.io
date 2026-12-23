@@ -1184,29 +1184,53 @@ if(window===top && location.hostname==='gymbruh.github.io' && window.MB_CONFIG){
  fetch(url+'/rest/v1/rpc/mb_visit',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},body:JSON.stringify({small_screen:innerWidth<=768}),referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{})
 }
 </script><dialog id=chat107 aria-label="Dracielite Alpha chat">
-<div class=bar107><div><small>GYMBRUH / V11.3</small><h2>Dracielite <small style="color:#bcff35;font-size:.55em">ALPHA</small></h2></div><button id=clear107>Clear</button><button id=exit107 aria-label="Close chat">✕</button></div>
+<div class=bar107><div><small>GYMBRUH / V11.3.1</small><h2>Dracielite <small style="color:#bcff35;font-size:.55em">ALPHA</small></h2></div><button id=clear107>Clear</button><button id=exit107 aria-label="Close chat">✕</button></div>
 <div class=modes107><button id=local107>Dracielite</button><button id=gem107>🔒 Gemini</button></div>
 <p id=mode107></p><label id=share107 hidden><input type=checkbox id=week107> Include my routine and set estimates</label>
 <div id=messages107 role=log aria-live=polite></div>
 <div id=chips107></div>
 <form id=send107><input aria-label="Chat question" maxlength=1500 placeholder="Ask about an exercise…" required autocomplete=off><button class=on>Send</button></form>
 </dialog><script src="chat110.js"></script><link rel="stylesheet" href="calc151.css"><script src="calc152.js"></script><link rel="stylesheet" href="studio16.css"><style>
-#mirrorStart,#mirrorPanel{position:absolute;left:12px;top:116px;z-index:5;border:1px solid #69754b;background:#121711f5;color:#c2ff42;border-radius:18px;font:600 13px system-ui;padding:9px 12px}
-#mirrorPanel{width:156px;box-sizing:border-box;padding:8px;font-size:12px;border-radius:14px}
-#mirrorPanel video{width:100%;height:96px;object-fit:contain;transform:scaleX(-1);background:black;border-radius:8px}
-#mirrorPanel div{margin:5px 0}
-#mirrorPanel button{font:600 12px system-ui;padding:6px;color:white;background:#30362b;border-radius:8px;margin-right:3px}
-#mirrorPanel button:last-child{color:#ffb5a9}
+#mirrorStart{position:absolute;left:12px;top:116px;z-index:5;border:1px solid #859b50;background:#121711;color:#c2ff42;border-radius:18px;font:700 14px system-ui;padding:10px 14px}
 #mirrorStart[hidden],#mirrorPanel [hidden],#mirrorPanel[hidden],body.equipment #mirrorStart{display:none!important}
-@media(max-width:850px){#mirrorStart,#mirrorPanel{left:8px;top:60px;font-size:12px}#mirrorPanel{width:134px;padding:5px}#mirrorPanel video{height:74px}}
-#mirrorPanel{max-height:calc(100% - 130px);overflow:auto;overscroll-behavior:contain}
-#mirrorCoach{display:grid;gap:5px;margin-top:6px;text-align:left;color:#eef4ee}
-#mirrorCoach select{width:100%;min-width:0;background:#21291d;color:white;padding:5px 1px;font:600 12px system-ui;border:1px solid #677552;border-radius:6px}
-#mirrorCoach strong{font-size:18px;color:#bcff35}
-#mirrorCoach pre{font:12px/1.3 monospace;margin:0}
-#mirrorCoach small{font:11px/1.25 system-ui;color:#d1dfbd}
-#mirrorCoach span{color:#ffcf83}
-#mirrorCoach button:last-child{color:#ddd}
-@media(max-width:850px){#mirrorPanel{max-height:calc(100% - 72px);width:140px}#mirrorPanel video{height:58px}}
-</style><script src="mirror113.js"></script></html>
+@media(max-width:850px){#mirrorStart{left:8px;top:60px;font-size:12px}}
+main:has(.mirrorWide){position:fixed!important;inset:0!important;z-index:9998!important;width:100vw!important;height:100dvh!important;transform:none!important}
+main>section.mirrorWide{position:fixed!important;inset:0!important;width:100vw!important;height:100dvh!important;max-height:none!important;z-index:9999!important;background:#0b100e!important;display:block!important;isolation:isolate;border-radius:0!important;margin:0!important;padding:0!important;max-width:none!important}
+main>section.mirrorWide>:not(#mirrorPanel):not(#c){display:none!important}
+main>section.mirrorWide #c{position:absolute!important;inset:0 auto auto 0!important;width:calc(100% - var(--rail))!important;height:100%!important}
+.mirrorWide{--rail:clamp(310px,32vw,480px)}
+#mirrorPanel{position:absolute;inset:0 0 0 auto;z-index:6;width:var(--rail,320px);max-width:100%;box-sizing:border-box;background:#111914;color:#eff7ef;padding:clamp(10px,1.5vw,22px);display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:max-content;align-content:start;gap:10px;overflow:auto;overscroll-behavior:contain;font:650 17px/1.25 system-ui;border-left:1px solid #344333}
+#mirrorPanel video{width:100%;height:clamp(84px,16vh,180px);transform:scaleX(-1);object-fit:contain;background:#080e0a;border-radius:14px}
+#mirrorPanel [role=status]{align-self:center;color:#c1ff56;overflow-wrap:anywhere}
+#mirrorPanel button,#mirrorCoach select{box-sizing:border-box;min-width:0;min-height:44px;border:1px solid #465445;border-radius:12px;background:#243027;color:white;font:700 16px system-ui;padding:7px}
+#mirrorPanel>button:nth-of-type(2){background:#512824;color:#ffd5ce;border-color:#99463e}
+#mirrorPanel #mirrorRemote,#mirrorPanel progress,#mirrorCoach{grid-column:1/-1}
+#mirrorPanel #mirrorRemote{background:#19231b;color:#dcf9b1;font-size:17px}
+#mirrorPanel progress{width:100%;height:12px;accent-color:#bcff35}
+#mirrorCoach{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}
+#mirrorCoach select,#mirrorCoach span,#mirrorCoach small,#mirrorCoach pre{grid-column:1/-1}
+#mirrorCoach select{width:100%;font-size:19px}
+#mirrorCoach strong{font:850 clamp(32px,3.3vw,54px)/1 system-ui;color:#c2ff42;font-variant-numeric:tabular-nums}
+#mirrorCoach button{grid-row:2;grid-column:2}
+#mirrorCoach span{grid-row:3;color:#ffdc92;font-size:clamp(23px,2vw,34px);text-align:center}
+#mirrorCoach pre{margin:0 auto;font:700 clamp(21px,1.8vw,33px)/1.32 monospace;color:#f2f8ee}
+#mirrorCoach small{color:#bfccbf;font-size:14px}
+@media(orientation:portrait),(max-width:640px) and (min-height:520px){
+.mirrorWide{--deck: min(53dvh,425px)}
+main>section.mirrorWide #c{width:100%!important;height:calc(100% - var(--deck))!important}
+#mirrorPanel{inset:auto 0 0;width:100%;height:var(--deck);gap:6px;padding:9px 12px 20px;grid-template-columns:1fr 1fr;font-size:14px;border-top:1px solid #43513e}
+#mirrorPanel video{position:fixed;top:10px;left:8px;width:23vw;height:16dvh;pointer-events:none}
+#mirrorPanel [role=status]{grid-column:1/-1;text-align:center}
+#mirrorPanel button,#mirrorCoach select{min-height:39px;font-size:15px;padding:5px}
+#mirrorCoach{gap:6px}#mirrorCoach pre{font-size:19px}
+}
+@media(max-height:510px) and (orientation:landscape){
+.mirrorWide{--rail: min(46vw,330px)}
+#mirrorPanel{gap:5px;padding:7px;font-size:14px}
+#mirrorPanel video{position:fixed;top:8px;left:8px;width:15vw;height:20vh}
+#mirrorPanel [role=status]{grid-column:1/-1}
+#mirrorCoach{gap:5px}#mirrorCoach pre{font-size:17px}
+#mirrorPanel button,#mirrorPanel #mirrorRemote,#mirrorCoach select{font-size:14px;min-height:36px}
+}
+</style><script src="mirror1131.js"></script></html>
 
