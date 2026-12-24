@@ -1184,7 +1184,7 @@ if(window===top && location.hostname==='gymbruh.github.io' && window.MB_CONFIG){
  fetch(url+'/rest/v1/rpc/mb_visit',{method:'POST',headers:{apikey:key,'Content-Type':'application/json'},body:JSON.stringify({small_screen:innerWidth<=768}),referrerPolicy:'no-referrer',keepalive:true}).catch(()=>{})
 }
 </script><dialog id=chat107 aria-label="Dracielite Alpha chat">
-<div class=bar107><div><small>GYMBRUH / V11.3.1</small><h2>Dracielite <small style="color:#bcff35;font-size:.55em">ALPHA</small></h2></div><button id=clear107>Clear</button><button id=exit107 aria-label="Close chat">✕</button></div>
+<div class=bar107><div><small>GYMBRUH / V11.4</small><h2>Dracielite <small style="color:#bcff35;font-size:.55em">ALPHA</small></h2></div><button id=clear107>Clear</button><button id=exit107 aria-label="Close chat">✕</button></div>
 <div class=modes107><button id=local107>Dracielite</button><button id=gem107>🔒 Gemini</button></div>
 <p id=mode107></p><label id=share107 hidden><input type=checkbox id=week107> Include my routine and set estimates</label>
 <div id=messages107 role=log aria-live=polite></div>
@@ -1232,5 +1232,46 @@ main>section.mirrorWide #c{width:100%!important;height:calc(100% - var(--deck))!
 #mirrorCoach{gap:5px}#mirrorCoach pre{font-size:17px}
 #mirrorPanel button,#mirrorPanel #mirrorRemote,#mirrorCoach select{font-size:14px;min-height:36px}
 }
-</style><script src="mirror1131.js"></script></html>
+#mirrorPanel{gap:7px;grid-template-columns:1fr 1fr;align-content:start}
+#mirrorPanel video{position:fixed;top:10px;left:10px;width:min(19vw,155px);height:min(15vh,130px);pointer-events:none}
+#mirrorPanel [role=status],#mirrorHelp,#clipStatus{grid-column:1/-1;text-align:center}
+#mirrorPanel [role=status]{font-size:clamp(18px,2vw,28px)}
+#mirrorHelp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+#mirrorHelp button{font-size:clamp(16px,1.55vw,24px);padding:5px 1px;min-height:44px}
+#mirrorHelp [data-action=Thumb_Down],#clipStatus{color:#ffada0;background:#421e1a}
+#mirrorHelp [data-action=Victory]{color:#152400;background:#c2ff42}
+#clipStatus{font:bold 24px monospace;position:fixed;top:10px;left:min(23vw,180px);border-radius:12px;padding:6px;z-index:10}
+#mirrorPanel:not(.bigStats) #mirrorCoach pre,#mirrorPanel:not(.bigStats) #mirrorCoach small,#mirrorPanel:not(.bigStats) #mirrorCoach button{display:none}
+#mirrorCoach{border-top:2px solid #475743;padding-top:6px;gap:5px}
+#mirrorCoach strong{font-size:clamp(34px,4vw,60px)}
+#mirrorCoach span{font-size:clamp(20px,2vw,32px)}
+#mirrorPanel.bigStats #mirrorHelp button:not([data-action=ILoveYou]):not([data-action=Thumb_Down]):not([data-action=Closed_Fist]){display:none}
+#mirrorPanel.bigStats #mirrorCoach pre{font-size:clamp(24px,2.55vw,40px);line-height:1.24}
+#mirrorPanel.bigStats #mirrorCoach small{font-size:16px}
+#mirrorPanel:not(.bigStats) [data-action=ILoveYou]{display:none}
+#mirrorPanel #mirrorRemote{font-size:clamp(16px,1.65vw,22px);min-height:35px;padding:4px}
+#mirrorPanel progress{position:absolute;top:0;left:0;margin:0}
+#mirrorLibrary{position:absolute;top:175px;left:12px;z-index:5}
+#mirrorLibrary[hidden]{display:none}
+#mirrorClips{background:#101914;color:white;border:1px solid #607956;border-radius:20px;max-width:min(85vw,410px)}
+#mirrorClips a{display:block;color:#c2ff42;padding:14px}
+@media(orientation:portrait),(max-width:640px) and (min-height:520px){
+.mirrorWide{--deck:min(60dvh,490px)}
+.mirrorWide:has(.bigStats){--deck:min(72dvh,575px)}
+#mirrorPanel{padding:7px 9px 14px;gap:4px}
+#mirrorHelp button{font-size:clamp(15px,4.6vw,22px);min-height:39px}
+#mirrorPanel.bigStats #mirrorCoach pre{font-size:min(8vw,32px)}
+#mirrorLibrary{top:109px}
+}
+@media(orientation:landscape) and (max-height:530px){
+#mirrorPanel{gap:3px}
+#mirrorPanel #mirrorHelp button{min-height:30px;font-size:14px}
+#mirrorPanel.bigStats #mirrorCoach pre{font-size:19px}
+}
+#mirrorHelp [data-action=Open_Palm]:last-of-type{grid-column:1/-1}
+#mirrorCoach pre{white-space:pre}
+#mirrorPanel.bigStats #mirrorCoach pre{font-size:min(7.6vw,calc(var(--rail) / 10.5))}
+@media(orientation:portrait){#mirrorPanel.bigStats #mirrorCoach pre{font-size:min(8vw,34px)}}
+@media(max-height:550px) and (orientation:landscape){#mirrorPanel.bigStats #mirrorCoach pre{font-size:18px}#mirrorPanel.bigStats #mirrorCoach small{display:none}}
+</style><script src="mirror114.js"></script></html>
 
